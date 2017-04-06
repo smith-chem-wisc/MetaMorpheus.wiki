@@ -30,7 +30,7 @@ Output is located in the ProteinGroups .tsv file and can be opened with Excel, N
 * Protein groups are constructed based on a global peptide FDR (all PSMs from all raw files are aggregated and FDR is applied to these aggregated results). Only peptides passing the 1% global FDR are used for protein group construction.
 * Proteins are digested *in silico* based on their modified sequences, so if a protein has a certain modification in a location that is unique to that protein even if the base sequence is not unique, if the modified sequence is detected it will only be associated with that one protein. This may change in the future. In any case, if "Treat modified peptides as different peptides" is checked, the output will display the modified sequences of each peptide in the protein groups file. At this point, this is mostly a display option though in the future it will probably become more important if the *in silico* digestion methodology changes.
 
-## References
+## Further Reading
 For an excellent and complete description of parsimony and the protein inference problem, consult:
 
 [Nesvizhskii, A. I.; Aebersold, R. Interpretation of Shotgun Proteomic Data. Mol. Cell. Proteomics 2005, 4 (10), 1419–1440.](http://www.mcponline.org/content/4/10/1419.short)
