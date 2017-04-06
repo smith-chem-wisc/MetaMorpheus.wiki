@@ -1,5 +1,3 @@
-# Quantification
-
 ## Label-Free quantification
 * LFQ is currently in a very early stage. It quantifies peptides based on MS1 intensity around an identifying MS2 spectrum.
 * Quantification occurs after identification. All MS1 peaks around the identification MS2 spectrum within the retention time window are checked for an expected isotopic distribution. The most intense peak within the RT window that meets the isotopic distribution requirements is used as the intensity of the peptide.
