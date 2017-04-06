@@ -2,7 +2,7 @@
 ### Search Task
 * "Aggregate Proteins" checkbox - constructs protein groups according to the rule of maximum parsimony (Occam's razor).
 * "Require at least two peptides to identify protein" checkbox - At least 2 peptides below 1% FDR are required to construct a target or contaminant protein group. PSMs still have a protein association listed in the PSM file even if that protein group only has one peptide (there are no orphan peptides).
-* "Treat modified peptides as different peptides" checkbox - Modified forms of a peptide base sequence are treated as different for the purposes of parsimony, protein group displays, peptide counts, etc. but not for the purposes of protein group scoring.
+* "Treat modified peptides as different peptides" checkbox - Modified forms of a peptide base sequence are treated as different for the purposes of parsimony, protein group displays, peptide counts, etc. but not for protein group scoring.
 
 ## Output
 Output is located in the ProteinGroups .tsv file and can be opened with Excel, Notepad, etc. Each header for the output is described here:
