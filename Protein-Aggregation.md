@@ -11,7 +11,7 @@ Output is located in the ProteinGroups .tsv file and can be opened with Excel, N
 * Gene - Gene names (from the input protein database) for all proteins in the group are listed here with the "|" character as the delimiter.
 * Protein Full Name - Protein names (from the input protein database) for all proteins in the group are listed here with the "|" character as the delimiter.
 * Number of proteins in group - The number of proteins in the protein group.
-* Unique peptides - Peptides that are unique to the listed protein (they can only come from that one protein, based on the database in silico digestion). Currently, peptides that are unique to the *group* are not listed here; i.e., a protein group with >1 protein will always have 0 unique peptides because they are shared between all proteins in the group.
+* Unique peptides - Peptides that are unique to the listed protein (they can only come from that one protein, based on the database _in silico_ digestion). Currently, peptides that are unique to the *group* are not listed here; i.e., a protein group with >1 protein will always have 0 unique peptides because they are shared between all proteins in the group.
 * Shared peptides - Peptides that are shared between multiple proteins or protein groups are listed.
 * Number of peptides - Sum of unique + shared peptides.
 * Number of unique peptides - Number of unique proteins for the group.
@@ -28,7 +28,7 @@ Output is located in the ProteinGroups .tsv file and can be opened with Excel, N
 * Indistinguishable proteins are listed; subset and subsumable proteins are not listed in the protein group. 
 * If multiple raw files are searched with "Aggregate Proteins" checked, MetaMorpheus will wait until the end of searching all the raw files to apply parsimony and construct protein groups based on the aggregate results. The upshot is that protein groups are stabilized run-to-run for comparison. 
 * Protein groups are constructed based on a global peptide FDR (all PSMs from all raw files are aggregated and FDR is applied to these aggregated results). Only peptides passing the 1% global FDR are used for protein group construction.
-* Proteins are digested *in silico* based on their modified sequences, so if a protein has a certain modification in a location that is unique to that protein even if the base sequence is not unique, if the modified sequence is detected it will only be associated with that one protein. This may change in the future. In any case, if "Treat modified peptides as different peptides" is checked, the output will display the modified sequences of each peptide in the protein groups file. At this point, this is mostly a display option though in the future it will probably become more important if the *in silico* digestion methodology changes.
+* Proteins are digested _in silico_ based on their modified sequences, so if a protein has a certain modification in a location that is unique to that protein even if the base sequence is not unique, if the modified sequence is detected it will only be associated with that one protein. This may change in the future. In any case, if "Treat modified peptides as different peptides" is checked, the output will display the modified sequences of each peptide in the protein groups file. At this point, this is mostly a display option though in the future it will probably become more important if the _in silico_ digestion methodology changes.
 
 ## Further Reading
 For an excellent and complete description of parsimony and the protein inference problem, consult:
