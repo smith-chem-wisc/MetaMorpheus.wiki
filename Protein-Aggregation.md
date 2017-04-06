@@ -1,4 +1,3 @@
-# Protein Aggregation
 ## Settings
 ### Search Task
 * "Aggregate Proteins" checkbox - constructs protein groups according to the rule of maximum parsimony (Occam's razor).
