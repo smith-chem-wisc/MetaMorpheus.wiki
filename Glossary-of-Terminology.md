@@ -138,9 +138,9 @@
 
 **score** -- MetaMorpheous score is incremented by one for each matching b- and y-ion. c- and z.-ions are used for ETD. The number after the decimal is the fraction of total peak intensity from the MS2 scan that can be assigned to the particular peptide spectral match.
 
-**Sequence coverage** -- The fraction of amino acids in the protein observed in any peptide spectral match with a Q value > 0.01.
+**Sequence coverage** -- 
 
-**Sequence coverage %**
+**Sequence coverage %** -- The fraction of amino acids in the protein observed in any peptide spectral match with a Q value > 0.01.
 
 **Shared peptides**
 
