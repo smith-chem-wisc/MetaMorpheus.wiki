@@ -1,7 +1,7 @@
 ## Settings
 ### Search Task
 * "Aggregate Proteins" checkbox - constructs protein groups according to the rule of maximum parsimony (Occam's razor).
-* "Require at least two peptides to identify protein" checkbox - At least 2 peptides below 1% FDR are required to construct a target or contaminant protein group. PSMs still have a protein association listed in the PSM file even if that protein group only has one peptide (there are no orphan peptides).
+* "Require at least two peptides to identify protein" checkbox - At least 2 peptides below with a Q-Value of <0.01 are required to construct a target or contaminant protein group. PSMs still have a protein association listed in the PSM file even if that protein group only has one peptide (there are no orphan peptides).
 * "Treat modified peptides as different peptides" checkbox - Modified forms of a peptide base sequence are treated as different for the purposes of parsimony, protein group displays, peptide counts, etc. but not for protein group scoring.
 
 ## Output
@@ -22,12 +22,12 @@ Output is located in the ProteinGroups .tsv file and can be opened with Excel, N
 * Decoy/Contaminant/Target - "D" means decoy protein group, "C" means contaminant, "T" means target.
 * Cumulative Target - Used for calculating Q-Value. Sum of target+contaminant proteins so far.
 * Cumulative Decoy - Used for calculating Q-Value. Sum of decoy proteins so far.
-* Q-Value (%) - FDR; i.e., a Q-Value of 0.01 represents a 1% protein FDR.
+* Q-Value (%)
 
 ## Methodology
 * Indistinguishable proteins are listed; subset and subsumable proteins are not listed in the protein group. 
 * If multiple raw files are searched with "Aggregate Proteins" checked, MetaMorpheus will wait until the end of searching all the raw files to apply parsimony and construct protein groups based on the aggregate results. The upshot is that protein groups are stabilized run-to-run for comparison. 
-* Protein groups are constructed based on a global peptide FDR (all PSMs from all raw files are aggregated and FDR is applied to these aggregated results). Only peptides passing the 1% global FDR are used for protein group construction.
+* Protein groups are constructed based on a global peptide Q-Value (all PSMs from all raw files are aggregated and the Q-Value cutoff is applied to these aggregated results). Only peptides below a global cutoff at Q-Value 0.01 are used for protein group construction.
 * Proteins are digested _in silico_ based on their modified sequences, so if a protein has a certain modification in a location that is unique to that protein even if the base sequence is not unique, if the modified sequence is detected it will only be associated with that one protein. This may change in the future. In any case, if "Treat modified peptides as different peptides" is checked, the output will display the modified sequences of each peptide in the protein groups file. At this point, this is mostly a display option though in the future it will probably become more important if the _in silico_ digestion methodology changes.
 
 ## Further Reading
