@@ -17,7 +17,7 @@ Output is located in the ProteinGroups .tsv file and can be opened with Excel, N
 * Number of unique peptides - Number of unique proteins for the group.
 * Sequence coverage % - Number of residues observed (in the group's peptides) divided by the total number of residues in the protein, as a percent.
 * Sequence coverage - Displays the sequence coverage for each protein in the group with the "|" character as the delimiter. Lowercase residues were not observed. Uppercase residues were observed.
-* Number of PSMs - Number of PSMs below 1% FDR corresponding to the peptides observed for the group.
+* Number of PSMs - Number of PSMs with Q-Values <0.01 corresponding to the peptides observed for the group.
 * Summed MetaMorpheus Score - The highest-scoring PSM per peptide base sequence, summed for all observed peptide base sequences. The list of protein groups are ordered by score.
 * Decoy/Contaminant/Target - "D" means decoy protein group, "C" means contaminant, "T" means target.
 * Cumulative Target - Used for calculating Q-Value. Sum of target+contaminant proteins so far.
