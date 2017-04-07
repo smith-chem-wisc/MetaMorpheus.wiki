@@ -86,7 +86,7 @@
 
 **Number of proteins in group** -- (Protein Groups Output) -- The number of proteins in the protein group. Multiple proteins are associated with a peptide identification when parsimony cannot distinguish between the options.
 
-**Number of PSMs** -- (Protein Groups Output) -- The number of peptide spectral matches below 1% FDR observed for all peptides assigned to the protein group.
+**Number of PSMs** -- (Protein Groups Output) -- The number of peptide spectral matches below with a Q-Value <0.01 observed for all peptides assigned to the protein group.
 
 **Number of unique peptides** -- (Protein Groups Output) -- Number of unique proteins for the protein group. See **Unique Peptides** definition.
 
@@ -136,11 +136,11 @@
 
 **scanRetentionTime** -- retention time specified in the scan header of the MS2 scan used for peptide spectral matching
 
-**score** -- MetaMorpheous score is incremented by one for each matching b- and y-ion. c- and z.-ions are used for ETD. The number after the decimal is the fraction of total peak intensity from the MS2 scan that can be assigned to the particular peptide spectral match.
+**score** -- MetaMorpheus score is incremented by one for each matching b- and y-ion. c- and z.-ions are used for ETD. The number after the decimal is the fraction of total peak intensity from the MS2 scan that can be assigned to the particular peptide spectral match.
 
-**Sequence coverage** -- (Protein Groups Output) -- Displays amino acids in the protein observed in any peptide spectral match with a Q value > 0.01 for each protein in the group, with the "|" character as the delimiter. Lowercase residues were not observed. Uppercase residues were observed.
+**Sequence coverage** -- (Protein Groups Output) -- Displays amino acids in the protein observed in any peptide spectral match with a Q value <0.01 for each protein in the group, with the "|" character as the delimiter. Lowercase residues were not observed. Uppercase residues were observed.
 
-**Sequence coverage %** -- (Protein Groups Output) -- The fraction of amino acids in the protein observed in any peptide spectral match with a Q value > 0.01.
+**Sequence coverage %** -- (Protein Groups Output) -- The fraction of amino acids in the protein observed in any peptide spectral match with a Q value <0.01.
 
 **Shared peptides** -- (Protein Groups Output) -- Peptides that are shared between multiple proteins in the protein database(s) used for the search are listed.
 
