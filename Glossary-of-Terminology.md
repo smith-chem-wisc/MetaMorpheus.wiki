@@ -82,13 +82,13 @@
 
 **notch** -- A narrow mass window in which the is an allowed mass difference between the experimentally observed peptide and the best matching theoretical peptide.
 
-**Number of peptides** -- Number of unique peptides observed in the run that match to the specified protein.
+**Number of peptides** -- (Protein Groups Output) -- Number of unique+shared peptides observed that match to the specified protein group.
 
-**Number of proteins in group** -- Multiple proteins are associated with a peptide identification when parsimony cannot distinguish between the options.
+**Number of proteins in group** -- (Protein Groups Output) -- The number of proteins in the protein group. Multiple proteins are associated with a peptide identification when parsimony cannot distinguish between the options.
 
-**Number of PSMs** -- The number of peptide spectral matches observed in the run for all peptides assigned to the protein or protein group.
+**Number of PSMs** -- (Protein Groups Output) -- The number of peptide spectral matches below 1% FDR observed for all peptides assigned to the protein group.
 
-**Number of unique peptides** -- The number of different unique peptides observed in the run for all peptides assigned to the protein or protein group.
+**Number of unique peptides** -- (Protein Groups Output) -- Peptides that are unique to the listed protein (they can only come from that one protein, based on the database _in silico_ digestion). Currently, peptides that are unique to the group are not listed here; i.e., a protein group with >1 protein will always have 0 unique peptides because they are shared between all proteins in the group.
 
 **numVariableMods**
 
@@ -138,15 +138,15 @@
 
 **score** -- MetaMorpheous score is incremented by one for each matching b- and y-ion. c- and z.-ions are used for ETD. The number after the decimal is the fraction of total peak intensity from the MS2 scan that can be assigned to the particular peptide spectral match.
 
-**Sequence coverage** -- 
+**Sequence coverage** -- (Protein Groups Output) -- Displays amino acids in the protein observed in any peptide spectral match with a Q value > 0.01 for each protein in the group, with the "|" character as the delimiter. Lowercase residues were not observed. Uppercase residues were observed.
 
-**Sequence coverage %** -- The fraction of amino acids in the protein observed in any peptide spectral match with a Q value > 0.01.
+**Sequence coverage %** -- (Protein Groups Output) -- The fraction of amino acids in the protein observed in any peptide spectral match with a Q value > 0.01.
 
-**Shared peptides**
+**Shared peptides** -- (Protein Groups Output) -- Peptides that are shared between multiple proteins in the protein database(s) used for the search are listed.
 
 **Start and End ResidueInProtein**
 
-**Summed MetaMorpheus Score**
+**Summed MetaMorpheus Score** -- (Protein Groups Output) -- The highest-scoring PSM per peptide base sequence, summed for all observed peptide base sequences. The list of protein groups are ordered by score.
 
 **terminal localization**
 
