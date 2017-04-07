@@ -2,7 +2,7 @@
 
 **AAsInCommon**
 
-**intensity** -- The maximum value (apex intensity) in the extraction ion chromatogram for the most abundant isotopic form of the quantified peptide. For TMT quantification, this will be 10 numbers separated by a "|", each representing a plex (see quantification page for details).
+**intensity** -- The maximum value (apex intensity) in the extracted ion chromatogram for the most abundant isotopic form of the quantified peptide. For TMT quantification, this will be 10 numbers separated by a "|", each representing a plex (see quantification page for details).
 
 **quantificationRT** -- The retention time of the extracted ion chromatogram apex peak for the quantified peptide (for LFQ). For TMT quantification, this is just the MS2 scan retention time.
 
