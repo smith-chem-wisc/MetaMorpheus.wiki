@@ -2,11 +2,9 @@
 
 **AAsInCommon**
 
-**apexIntensity** -- The maximum value in the extraction ion chromatogram for the most abundant isotopic form of the quantified peptide.
+**intensity** -- The maximum value (apex intensity) in the extraction ion chromatogram for the most abundant isotopic form of the quantified peptide. For TMT quantification, this will be 10 numbers separated by a "|", each representing a plex (see quantification page for details).
 
-**apexMz** -- The m/z for the most abundant charge state of the most abundant isotopic form of the peptide.
-
-**apexRT** -- The retention time of the extracted ion chromatogram peak for the quantified peptide.
+**quantificationRT** -- The retention time of the extracted ion chromatogram apex peak for the quantified peptide (for LFQ). For TMT quantification, this is just the MS2 scan retention time.
 
 **Area 0.01t**
 
@@ -28,9 +26,9 @@
 
 **CountTarget**
 
-**Cumulative Decoy** -- The target/decoy approach for determination of **FDR** yields lists of peptides and proteins matching either target or decoy. These commingled lists are sorted by scored. The top scoring decoy match is labeled as 1. Each additional match to decoy is incremented by one. The total count of decoy matches scoring at or above a particular score at any point in the list is reported as **Cumulative Decoy**. **Cumulative Decoy** divided by **Cumulative Target** is the **FDR**.
+**Cumulative Decoy** -- The target/decoy approach for determination of **FDR** yields lists of peptides and proteins matching either target or decoy. These commingled lists are sorted by score. The top scoring decoy match is labeled as 1. Each additional match to decoy is incremented by one. The total count of decoy matches scoring at or above a particular score at any point in the list is reported as **Cumulative Decoy**. **Cumulative Decoy** divided by **Cumulative Target** is the **FDR**.
 
-**Cumulative Target** -- The target/decoy approach for determination of **FDR** yields lists of peptides and proteins matching either target or decoy. These commingled lists are sorted by scored. The top scoring target match is labeled as 1. Each additional match to target is incremented by one. The total count of target matches scoring at or above a particular score at any point in the list is reported as **Cumulative Target**. **Cumulative Decoy** divided by **Cumulative Target** is the **FDR**.
+**Cumulative Target** -- The target/decoy approach for determination of **FDR** yields lists of peptides and proteins matching either target or decoy. These commingled lists are sorted by score. The top scoring target match is labeled as 1. Each additional match to target is incremented by one. The total count of target matches scoring at or above a particular score at any point in the list is reported as **Cumulative Target**. **Cumulative Decoy** divided by **Cumulative Target** is the **FDR**.
 
 **cumulative_decoy**
 
@@ -79,8 +77,6 @@
 **MissedCleavages** -- Digestion of proteins into peptides by proteases (e.g. trypsin) is occasionally incomplete. Users may specify the number of allowed missed cleavages to compensate for incomplete digestion of proteins. This expands the search space. Commonly, two missed cleavages are allowed. However, observation of missed cleavages should be expected as a rare evenet.
 
 **ModsInCommon**
-
-**mostAbundantMass**
 
 **NextAminoAcid** -- Amino acid in the protein that is next in line on the C-terminal end.
 
