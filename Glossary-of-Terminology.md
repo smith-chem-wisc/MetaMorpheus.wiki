@@ -66,9 +66,9 @@
 
 **MassShift**
 
-**matched ion counts** --
+**matched ion counts** -- Number of predicted fragment ions observed in the experimental spectrum.
 
-**matched ions** --
+**matched ions** -- The predicted fragment ions observed in the experimental spectrum are listed.
 
 **MedianLength** --
 
@@ -88,7 +88,7 @@
 
 **Number of PSMs** -- (Protein Groups Output) -- The number of peptide spectral matches below 1% FDR observed for all peptides assigned to the protein group.
 
-**Number of unique peptides** -- (Protein Groups Output) -- Peptides that are unique to the listed protein (they can only come from that one protein, based on the database _in silico_ digestion). Currently, peptides that are unique to the group are not listed here; i.e., a protein group with >1 protein will always have 0 unique peptides because they are shared between all proteins in the group.
+**Number of unique peptides** -- (Protein Groups Output) -- Number of unique proteins for the protein group. See **Unique Peptides** definition.
 
 **numVariableMods**
 
@@ -160,5 +160,4 @@
 
 **Uniprot**
 
-**Unique peptides** -- Peptides that are unique in the proteome. These can only be assigned to a single protein. The user can specify if modified peptides can be considered as unique.
-
+**Unique peptides** -- (Protein Groups Output) -- Peptides that are unique to the listed protein (they can only come from that one protein, based on the database _in silico_ digestion). Currently, peptides that are unique to the group are not listed here; i.e., a protein group with >1 protein will always have 0 unique peptides because they are shared between all proteins in the group.
