@@ -1,0 +1,10 @@
+### * FattyAcid
+### * FixedTMT
+### * Glycan
+### * Metal
+### * missing
+### * Mod
+### * PeptideTermMod
+### * ProteinTermMod
+### * substitution
+### * TandemMassTag
