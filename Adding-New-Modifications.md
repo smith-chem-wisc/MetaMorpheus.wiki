@@ -15,7 +15,7 @@ Each modification contains a number of fields designated by a two letter code. I
 ### * MM   Monoisotopic mass (Required)
    The exact atomic mass shift produced by the modification. Please use at least 5 decimal places of accuracy.
 ### * MT   Modification type (Required)
-   This specifies which modification group the modification should be included with. Existing modification types are described here. The user is free to designate their own type, which creates a separate list.
+   This specifies which modification group the modification should be included with. Existing modification types are described [here](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Modification-Types). The user is free to designate their own type, which creates a separate list.
 ### * NL   Neutral loss
    Certain PTMs (e.g. phosphorylation) have labile modifications that can be lost during ionization. The peptide parent mass in MS1 may be seen with or with out the modification. Specifying neutral loss tells MetaMorpheus to take this phenomenon into account.
 ### * OM   Masses seen in the histogram
