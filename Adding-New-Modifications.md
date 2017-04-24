@@ -1,0 +1,28 @@
+User created modifications can be added to Metamorpheus. New modifications can be used as variable, fixed or in G-PTM-D. Any modification that the user wishes to add can be added either to one of the modifications text files in the MODS folder of MetaMorpheus or to a new text file. 
+
+Each modification contains a number of fields designated by a two letter code. Information for these fields follows the letter code separated by three space characters. 
+
+### * AC   Accession
+   An accession number of frequently supplied by the primary databases (e.g. UniProt and Unimod).
+### * CF   Chemical formula (Required)
+   This is the chemical formula of the added or removed atoms. This is required but the mass shift used is specified by MM.
+### * DI   Diagnostic Ions
+   Certain PTMs (e.g. acetylation or glycosylation) produce small diagnostic fragment ions that can be detected in MS/MS spectra. These ions can serve as useful indicators of the presence of the corresponding PTM. This feature is currently disabled.
+### * DR   External database links
+### * FT   Feature key
+### * ID   Identifier (Required)
+   This is the text used to describe the modification in the output.
+### * MM   Monoisotopic mass (Required)
+   The exact atomic mass shift produced by the modification. Please use at least 5 decimal places of accuracy.
+### * MT   Modification type (Required)
+   This specifies which modification group the modification should be included with. Existing modification types are described here. The user is free to designate their own type, which creates a separate list.
+### * NL   Neutral loss
+   Certain PTMs (e.g. phosphorylation) have labile modifications that can be lost during ionization. The peptide parent mass in MS1 may be seen with or with out the modification. Specifying neutral loss tells MetaMorpheus to take this phenomenon into account.
+### * OM   Masses seen in the histogram
+### * PP   Position of the modification in the polypeptide (Required)
+   Choose from the following options: Anywhere.; Peptide N-terminal.; N-terminal.; Peptide C-terminal.
+   DON'T FORGET THE .
+### * TG   Target (Required)
+   Amino acid letter code capitalized or written out. Muliple targets separated by " or "
+### * //   Break between modifications
+
