@@ -28,7 +28,6 @@ Output is located in the ProteinGroups .tsv file and can be opened with Excel, N
 * Indistinguishable proteins are listed; subset and subsumable proteins are not listed in the protein group. 
 * If multiple raw files are searched with "Apply Protein Parsimony & Construct Protein Groups" checked, MetaMorpheus will wait until the end of searching all the raw files to apply parsimony and construct protein groups based on the aggregate results. The upshot is that protein groups are stabilized run-to-run for comparison. 
 * Protein groups are constructed based on a global peptide Q-Value (all PSMs from all raw files are aggregated and the Q-Value cutoff is applied to these aggregated results). Only peptides below a global cutoff at Q-Value 0.01 are used for protein group construction.
-* Proteins are digested _in silico_ based on their modified sequences, so if a protein has a certain modification in a location that is unique to that protein even if the base sequence is not unique, if the modified sequence is detected it will only be associated with that one protein. This may change in the future. In any case, if "Treat modified peptides as different peptides" is checked, the output will display the modified sequences of each peptide in the protein groups file. At this point, this is mostly a display option though in the future it will probably become more important if the _in silico_ digestion methodology changes.
 
 ## Further Reading
 For an excellent and complete description of parsimony and the protein inference problem, consult:
