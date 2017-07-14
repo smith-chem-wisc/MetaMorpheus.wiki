@@ -68,7 +68,7 @@ With your help. A nice feature of MetaMorpheus is the ability to simultaneously 
 
 ## I'm a nerd. I really want to know what's under the hood.
 
-Look no further. Below you will find all the technical details that make MetaMorpheus hum. If you have an issue or a question, please click on the "Issues" tab of this GitHub repository and let us know. We'll respond quickly.
+Look no further. Below you will find all the technical details that make MetaMorpheus hum. If you have an issue or a question, please click on the "[Issues](https://github.com/smith-chem-wisc/MetaMorpheus/issues)" tab of this GitHub repository and let us know. We'll respond quickly.
 
 ## Scoring Peptide Matches
 
