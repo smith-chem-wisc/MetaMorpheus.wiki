@@ -1,0 +1,3 @@
+The Human Proteome Organization ([HUPO](https://www.hupo.org/)) [Proteomics Standards Initiative](http://www.psidev.info/mzidentml) has provided XML Schema, controlled vocabulary and documentation to facilitate data comparison, exchange and verification. We support this initiative. The results from proteomics searches, where protein parsimony is selected, are provided as .mzID in addition to other MetaMorpheus specific tab-delimited text files.
+
+These .mzID results files can be uploaded directly to the [proteomeXchange](http://www.proteomexchange.org/) proteomics data repository. They can also be loaded into [Peptide Shaker](http://compomics.github.io/projects/peptide-shaker.html) for further evaluation. 
