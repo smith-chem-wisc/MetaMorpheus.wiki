@@ -4,35 +4,16 @@
 - Select "New Calibrate Task" tab
 - Search Parameters: Make the appropriate adjustments to the settings. Try to use standard search tolerance (10-20ppm for high resolution orbitrap data)
 - Modifications: Use standard modifications (e.g. fixed carbamidomethylation, variable oxidation and localize all modifications checked if using .xml database)
-- Calibration Parameters: Maximum Parallel Calibrations = -1 allows all computer cores to be used; check Non-Linear Calibration
+- Calibration Parameters: MaxDegreeOfParallelism limits the numbers of files analyzed simultaneously. Calibrating several large data files simultaneously can really slow down performance and [precautions should be taken](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Strategies-for-searching-large-datasets)
+- check Non-Linear Calibration checkbox
 - Select "Add the Calibration Task"
 - Run all tasks!
 ## What should I expect?
-The calibration task can take several minutes. It consists of multiple searches wherein confident peptide identifications are made and used to calibrate the MS1 and MS2 spectra in the vicinity of that scan. The "vicinity" of the scan changes depending on the density of identifications. The calibration function considers retention time, m/z and charge state.
-
-An initial search is performed. Then two text files are generated with the names rawfilename_beforesc1.ms1dptsv rawfilename_beforesc1.ms2dptsv. These two text files contain the list of points that are used for calibration. After calibration, another search is performed to determine if the number of identified PSMs has increased. The calibration processed is iterated until the number of new PSMs stops increasing. Then, a final search is performed. 
+The calibration task can take several minutes. It consists of multiple searches wherein confident peptide identifications are made and used to calibrate the MS1 and MS2 spectra in the vicinity of that scan. The "vicinity" of the scan changes depending on the density of identifications. The calibration function considers retention time, m/z and charge state. 
 
 A results file is generated that specifies the average mass difference and standard deviation for PSM delta mass before and after calibration.
 
-A portion of a typical results file is shown below. You see that the number of training points increased and that the average and standard deviations decreased.
+A calibrated .mzML file is produced for each input file with the text "-Calibrated" appended to the filename. File format for each .mzML file is version [1.1.O](http://www.psidev.info/mzml_1_0_0%20)
 
-		Round 1
-			Training points: 221658
-			Ms1meanSd: (0.000234038175863234, 0.0013489157941418)
-			Ms1MassChargeSeen: 181325
-			Ms1MassChargeSeenAndIgnoredBecause too many: 13
-			Ms2meanSd: (-0.000148699789786606, 0.00210416405789904)
-			Ms2MassChargeSeen: 616249
-			Ms2MassChargeSeenAndIgnoredBecause too many: 136
-			Ms1Calibration function: Linear numFeatures: 4 transform num outputs: 4
-			Ms2Calibration function: Linear numFeatures: 4 transform num outputs: 4
-		Round 2
-			Training points: 238437
-			Ms1meanSd: (0.000205594830258984, 0.00103156932990676)
-			Ms1MassChargeSeen: 271525
-			Ms1MassChargeSeenAndIgnoredBecause too many: 26
-			Ms2meanSd: (-2.66108016580029E-05, 0.00198002723725214)
-			Ms2MassChargeSeen: 617566
-			Ms2MassChargeSeenAndIgnoredBecause too many: 145
-			Ms1Calibration function: Linear numFeatures: 3 transform num outputs: 3
-			Ms2Calibration function: Linear numFeatures: 3 transform num outputs: 3
+## Troubleshooting
+Input files are occasionally so badly calibrated that no training points are found. This causes a failure to calibrate. A good remedy to this problem is to increase the parent mass tolerance somewhat. In practice, we often do a standard search of the uncalibrated data using a liberal parent mass tolerance. Then we create a histogram with ppm mass error on the x-axis to see the range of identifications. Then we set the calibration tolerance accordingly.
