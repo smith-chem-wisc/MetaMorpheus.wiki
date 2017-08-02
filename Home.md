@@ -14,7 +14,7 @@ MetaMorpheus is the solution to all your woes. It comes prepackaged with the PTM
 
 It does. MetaMorpheus uses very high stringency standards. The narrowest possible tolerances for parent and fragment mass are used. Posterior error probability is calculated for each match and a 1% local FDR is required. Moreover, localization of each PTM is attempted and reported. In addition, diagnostic ions are also detected that aid in the confident assignment.
 
-## What else does MetaMorpheous do?
+## What else does MetaMorpheus do?
 
 One of the key features that users will immediately take note of is the calibration. Several PTMs have very similar mass. Sulfonation (79.956815) and phosphorylation (79.966331Da) are only 0.009516Da apart. Acetylation (42.010565) and trimethylation (42.046950) are only 0.036385Da apart. High-quality calibration can make all the difference in the world in accurately discovering and identifying PTMs.  
 
