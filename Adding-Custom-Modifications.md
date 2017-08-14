@@ -1,6 +1,6 @@
-User created modifications can be added to Metamorpheus. New modifications can be selected in Metamorpheus as variable, fixed or for use in G-PTM-D. The existing modifications are organized in text files in the "Mods" folder of MetaMorpheus. The user is free to add modifications by either editing those files or by creating a new text file (preferably using [Notepad++](https://notepad-plus-plus.org/), which helps one get the syntax correct). Each modification contains a number of fields designated by a two letter code (see list below). Information for these fields follows the letter code separated by three space characters. 
+User created modifications can be added to Metamorpheus. New modifications can be selected in Metamorpheus as variable, fixed or for use in G-PTM-D. The existing modifications are organized in text files in the "Mods" folder of MetaMorpheus. The user is free to add modifications by either editing those files or by creating a new text file (preferably using [Notepad++](https://notepad-plus-plus.org/), which helps one get the syntax correct). 
 
-Each modification contains a number of fields designated by a two letter code. Information for these fields follows the letter code separated by three space characters. ***EACH FIELD VALUE PAIR MUST BE ON A SEPARATE LINE*** 
+Each modification contains a number of fields designated by a two letter code (see list below). Information for these fields follows the letter code separated by three space characters. ***EACH FIELD VALUE PAIR MUST BE ON A SEPARATE LINE*** 
 
 ### * AC   Accession
    An accession number of frequently supplied by the primary databases (e.g. UniProt and Unimod).
