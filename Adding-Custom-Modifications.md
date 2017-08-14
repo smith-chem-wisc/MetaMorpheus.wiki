@@ -5,7 +5,7 @@ Each modification contains a number of fields designated by a two letter code. I
 ### * AC   Accession
    An accession number of frequently supplied by the primary databases (e.g. UniProt and Unimod).
 ### * CF   Chemical formula (Required)
-   This is the chemical formula of the added or removed atoms. This is required but the mass shift used is specified by MM.
+   This is the chemical formula of the added or removed atoms. This is required but the mass shift used is specified by MM. The particular isotope of the element can be specified in curly braces following the atom name. For example, carbon-13 is written as **C{13}** in the chemical formula. 
 ### * DI   Diagnostic Ions
    Certain PTMs (e.g. acetylation or glycosylation) produce small diagnostic fragment ions that can be detected in MS/MS spectra. These ions can serve as useful indicators of the presence of the corresponding PTM. This feature is currently disabled.
 ### * DR   External database links
