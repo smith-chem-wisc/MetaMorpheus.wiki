@@ -102,6 +102,8 @@
 
 **PeptideMonoisotopicMass** -- The mass of the peptide calculated from atoms in their most abundant isotopic form (12C, 16O, 14N, etc.). This is the uncharged (neutral) mass.
 
+**Precursor Mass** -- 
+
 **PreviousAminoAcid** -- The amino acid in the protein preceding the specified peptide.
 
 **protCtermLocFrac**
