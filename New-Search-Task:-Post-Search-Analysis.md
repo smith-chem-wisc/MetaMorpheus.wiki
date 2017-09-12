@@ -2,12 +2,12 @@
 <img src="https://user-images.githubusercontent.com/16841846/30337118-f044a822-97ac-11e7-99cd-8b2a90db2f8d.png" width="600">
 </p>
 
-1. Apply protein parsimony and construct protein groups --
-2. Require at least two peptides to identify protein --
-3. Treat modified peptides as different peptides --
-4. Quantify peptides/proteins --
-5. Match between runs --
-6. Tolerance --
-7. Do histogram analysis --
-8. Write Pruned Database --
-9. Keep UniProt Modifications --
+1. Apply protein parsimony and construct protein groups -- [Protein parsimony](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Protein-Parsimony-&-Grouping-(Protein-Inference)) is performed on the set of observed peptide spectral matches. Once parsimony is performed, the protein assignment for each PSM is updated. Selecting protein parsimony is required for match between runs and protein quantification.
+2. Require at least two peptides to identify protein -- Two unique peptides can be required by the user for highly stringent protein parsimony if desired.
+3. Treat modified peptides as different peptides -- There are a couple of instances where this is appropriate. First, two or more proteins may share a particular peptide sequence. However, the correct parent protein may be discernible because of specified PTMs. When this box is checked, modified peptides that are not distinguishable by sequence may be used as unique peptides for parsimony if they are distinguishable by PTMs. Second, proteoforms may be distinguished by the position of their PTMs. 
+4. Quantify peptides/proteins -- Peptides and proteins are quantified using [FlashLFQ](https://github.com/smith-chem-wisc/FlashLFQ) when this box is checked. FlashLFQ is an ultrafast label-free quantification algorithm for mass-spectrometry proteomics.
+5. Match between runs -- Peptides not selected for fragmentation may still be identified using the match between runs feature. Here, any peptide identified in one raw file is sought in other raw files in a small mass and retention time window around the original. 
+6. Tolerance -- Specifies the parent mass tolerance used for match between runs.
+7. Do histogram analysis -- This feature is particularly useful in the analysis of open mass tolerance (modern) search results. Mass shifts observed are clustered and analyzed for amino-acid specificity. This can help greatly in the assignment of mass shifts to PTMs and amino acid substitutions.
+8. Write Pruned Database -- G-PTM-D can add a number of possible modifications to a database. The Write Pruned Database function can be used following the second pass search to create a database with only those modifications observed on peptides detected with FDR < 1%. This eliminates superfluous PTMs.
+9. Keep UniProt Modifications -- This is used in conjunction with the Write Pruned Database feature. It keeps UniProt annotated modifications in the database regardless of whether or not they were observed on a peptide with FDR < 1%.
