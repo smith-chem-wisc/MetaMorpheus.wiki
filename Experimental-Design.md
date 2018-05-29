@@ -1,5 +1,3 @@
-# Experimental Design
-
 ## Purpose
 The purpose of specifying the experimental design is to provide MetaMorpheus with extra information about the spectra files you want to search, specifically each file's condition (_e.g._, normal or cancer tissue), the biological replicate, the fraction (if your samples are fractionated), and the technical replicate. This information is currently used to normalize intensities. In the future, we plan to extend this functionality to other aspects of MetaMorpheus (_e.g._, identification analysis). A Wiki page about normalization in FlashLFQ/MetaMorpheus is forthcoming.
 
