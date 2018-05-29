@@ -22,3 +22,4 @@ The experimental design window, when "Save" is clicked, saves a file called Expe
 Currently, the experimental design settings are only used for intensity (i.e., quantification) normalization. In the future, we plan to use these experimental design settings for PSM analysis.
 
 ## Example .tsv
+[ExperimentalDesign.zip](https://github.com/smith-chem-wisc/MetaMorpheus/files/2048804/ExperimentalDesign.zip)
