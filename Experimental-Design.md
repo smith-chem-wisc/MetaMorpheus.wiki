@@ -1,7 +1,7 @@
 # Experimental Design
 
 ## Purpose
-The purpose of specifying the experimental design is to provide MetaMorpheus with extra information about the spectra files you want to search, specifically each file's condition (e.g., normal or cancer tissue), the biological replicate, the fraction (if your samples are fractionated), and the technical replicate. This information is currently used to normalize intensities. In the future, we plan to extend this functionality to other aspects of MetaMorpheus (e.g., identification analysis). See the Normalization section for a description of the normalization functions.
+The purpose of specifying the experimental design is to provide MetaMorpheus with extra information about the spectra files you want to search, specifically each file's condition (e.g., normal or cancer tissue), the biological replicate, the fraction (if your samples are fractionated), and the technical replicate. This information is currently used to normalize intensities. In the future, we plan to extend this functionality to other aspects of MetaMorpheus (e.g., identification analysis). A Wiki page about normalization in FlashLFQ/MetaMorpheus is forthcoming.
 
 ## In the MetaMorpheus Interface
 The experimental design can be specified by clicking the "Experimental Design" button in the bottom-left part of the interface, under the mass spectra files. The experimental design window looks like this:
@@ -23,4 +23,5 @@ Currently, the experimental design settings are only used for intensity (i.e., q
 
 ## Example .tsv
 Note: You do not need to download this if you're using the graphical version of MetaMorpheus. You only need to download this and edit it manually if you're running the command-line version of MetaMorpheus.
+
 [ExperimentalDesign.zip](https://github.com/smith-chem-wisc/MetaMorpheus/files/2048804/ExperimentalDesign.zip)
