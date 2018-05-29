@@ -10,10 +10,10 @@ The experimental design can be specified by clicking the "Experimental Design" b
 
 ## Formatting
 Requirements for each designation for experimental design are listed here:
-> - Condition - Not blank
+> - Condition - Cannot be blank
 > - Biorep - an integer, at least 1, starting at 1. Each condition must have continuous biorep numbers starting at 1. For example, bioreps 1, 3, and 4 are not valid because biorep 2 is missing. In this case you would label the bioreps as 1, 2, and 3.
-> - Fraction - An integer, at least 1. Each biorep must have continuous fraction numbers starting at 1. If your data is not fractionated, just enter 1 for all fractions. It is OK for two bioreps to have different total numbers of fractions. It is NOT recommended to use a biorep if it is _missing_ a fraction with significant peptide intensity (_e.g._, biorep 2 is missing fraction #5 out of 10 total fractions).
-> - Techrep - An integer, at least 1. Each fraction must have continuous techrep numbers starting at 1.
+> - Fraction - an integer, at least 1. Each biorep must have continuous fraction numbers starting at 1. If your data is not fractionated, just enter 1 for all fractions. It is OK for two bioreps to have different total numbers of fractions. It is NOT recommended to use a biorep if it is _missing_ a fraction with significant peptide intensity (_e.g._, biorep 2 is missing fraction #5 out of 10 total fractions).
+> - Techrep - an integer, at least 1. Each fraction must have continuous techrep numbers starting at 1.
 
 ## Advanced
 The experimental design window, when "Save" is clicked, saves a file called ExperimentalDesign.tsv to the folder with the first spectra file marked "Use". There is no practical reason why you would want to alter this file manually if you are using the GUI (graphical user interface). If you are using the command-line version of MetaMorpheus, however, you will need to create the .tsv file yourself manually. An example file is attached on the bottom of this page. Be sure to follow the "Formatting" rules.
