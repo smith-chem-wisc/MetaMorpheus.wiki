@@ -48,17 +48,21 @@
 
 **Localized Scores**
 
-**Mass Diff (Da)** -- The absolute mass difference between the identified peptide theoretical mass and the mass of the experimental reported as the precursor.
+**Mass Diff (Da)** -- The absolute mass difference between the observed and theoretical precursor mass. (Calculated as observed-theoretical).
 
-**MassDiff (ppm)** -- The ppm mass difference between the identified peptide theoretical mass and the mass of the experimental reported as the **BestMassInPrecursor**.
+**MassDiff (ppm)** -- The ppm mass difference between the observed and theoretical precursor mass. (Calculated as observed-theoretical).
 
-**Matched Ion Counts**
+**Matched Ion Counts** -- The number of product ions found for each series.
 
-**Matched Ion Mass Diff (Da)** -- The absolute mass difference between the observed and theoretical precursor mass. (Calculated as observed-theoretical).
+**Matched Ion Series** -- The found product ions and their respective charges.
 
-**Matched Ion Mass Diff (Ppm)** -- The ppm mass difference between the identified peptide theoretical mass and the mass of the experimental reported as the **BestMassInPrecursor**.
+**Matched Ion Mass Diff (Da)** -- The absolute mass differences between the observed and theoretical product ion masses. (Calculated as observed-theoretical). Order can be found in **Matched Ion Series** 
 
-**Matched Ion Masses**
+**Matched Ion Mass Diff (Ppm)** -- The ppm mass differences between the observed and theoretical product ion masses. (Calculated as observed-theoretical). Order can be found in **Matched Ion Series** 
+
+**Matched Ion Mass-To-Charge Ratios** -- The theoretical m/zs that were matched to the observed spectrum. 
+
+**Matched Ion Intensities** -- The observed intensities for the matched product ions.
 
 **Missed Cleavages** -- Digestion of proteins into peptides by proteases (e.g. trypsin) is occasionally incomplete. Users may specify the number of allowed missed cleavages to compensate for incomplete digestion of proteins. This expands the search space. Commonly, two missed cleavages are allowed. However, observation of missed cleavages should be expected as a rare event.
 
