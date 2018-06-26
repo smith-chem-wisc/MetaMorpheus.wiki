@@ -54,7 +54,7 @@
 
 **Matched Ion Counts**
 
-**Matched Ion Mass Diff (Da)** -- The absoulte mass difference between the identified peptide theoretical mass and the mass of the experimental reported as the **BestMassInPrecursor**.
+**Matched Ion Mass Diff (Da)** -- The absolute mass difference between the observed and theoretical precursor mass. (Calculated as observed-theoretical).
 
 **Matched Ion Mass Diff (Ppm)** -- The ppm mass difference between the identified peptide theoretical mass and the mass of the experimental reported as the **BestMassInPrecursor**.
 
