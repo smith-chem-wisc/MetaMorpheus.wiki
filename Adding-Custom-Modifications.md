@@ -22,7 +22,7 @@ Each modification contains a number of fields designated by a two letter code (s
 ### * OM   Masses seen in the histogram
 ### * PP   Position of the modification in the polypeptide (Required)
    Choose from the following options: Anywhere.; Peptide N-terminal.; N-terminal.; Peptide C-terminal.
-   DON'T FORGET THE .
+   DON'T FORGET THE '.'
 ### * TG   Target (Required)
    Amino acid letter code capitalized or written out. Muliple targets separated by " or "
 ### * //   Break between modifications
