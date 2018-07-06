@@ -14,7 +14,7 @@ Each modification contains a number of fields designated by a two letter code (s
 ### * ID   Identifier (Required)
    This is the text used to describe the modification in the output.
 ### * MM   Monoisotopic mass (Required if CF is not supplied/defined)
-   The exact atomic mass shift produced by the modification. Please use at least 5 decimal places of accuracy. This will override the monoisotopic mass described in the chemical formula because there are case where the mass of the mod and the mass shift from the mod are different (e.g. trimethylation has mass of 43 but mass shift from trimethylation is 42).
+   The exact atomic mass shift produced by the modification. Please use at least 5 decimal places of accuracy. This will override the monoisotopic mass described in the chemical formula because there are cases where the mass of the mod and the mass shift from the mod are different (e.g. trimethylation has mass of 43 but mass shift from trimethylation is 42).
 ### * MT   Modification type (Required)
    This specifies which modification group the modification should be included with. Existing modification types are described [here](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Modification-Types). The user is free to designate their own type, which creates a separate list.
 ### * NL   Neutral loss (if any)
