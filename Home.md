@@ -55,7 +55,7 @@ But.....That only makes the database of PTMs. What you want to do now is:
 
 ## I want to do everything.
 
-Good news. You can. Just add all the individual tasks before you click on "Run all tasks!" and MetaMorpheous will take care of everything. In order:
+Good news. You can. Just add all the individual tasks before you click on "Run all tasks!" and MetaMorpheus will take care of everything. In order:
 * [Calibrate](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Calibration)
 * G-PTM-D
 * Search - NOTE: This search will include all modifications discovered in G-PTM-D automatically. **HURRAY!** 
