@@ -4,4 +4,4 @@
 * Peptides are quantified by apex intensity, meaning that the most intense peak that meets the quantification criteria will be reported as the intensity (rather than integrated peak intensity).
 
 ## Protein Quantification
-* Protein label-free quantification is also handled by FlashLFQ. Peptides that are shared between multiple protein groups have their intensity evenly split between those groups. Protein quantification is currently the sum of all the protein group's peptide intensities, ignoring peptides that were ambiguously quantified in any run.
+* Protein label-free quantification is also handled by FlashLFQ. See [the FlashLFQ page](https://github.com/smith-chem-wisc/FlashLFQ) for a description of how protein quantification is handled.
