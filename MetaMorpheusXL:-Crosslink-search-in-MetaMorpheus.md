@@ -8,7 +8,7 @@
 
 Crosslink Search panel:
 * Crosslink Precursor mass tolerance: Set Cross-link peptides total precursor mass tolerance.
-* Cross linker Type: choose the cross-linker the data used. If choose ‘UserDefined’, you need to specify the cross-linker information by yourself. We have provided a [user guide to help you create your own crosslinker].(https://github.com/smith-chem-wisc/MetaMorpheus/files/2291438/MetaMorpheusXL.User.Guide_UserDefinedCrosslinker.pdf)
+* Cross linker Type: choose the cross-linker the data used. If choose ‘UserDefined’, you need to specify the cross-linker information by yourself. We have provided a [user guide to help you create your own crosslinker](https://github.com/smith-chem-wisc/MetaMorpheus/files/2291438/MetaMorpheusXL.User.Guide_UserDefinedCrosslinker.pdf).
 * Search Top matches: will help to define the number of top matched peptides for the open search. 
 
 Search Parameters panel:
