@@ -14,6 +14,10 @@ MetaMorpheus is the solution to all your woes. It comes prepackaged with the PTM
 
 It does. MetaMorpheus uses very high stringency standards. The narrowest possible tolerances for parent and fragment mass are used. Posterior error probability is calculated for each match and a 1% local FDR is required. Moreover, localization of each PTM is attempted and reported. In addition, diagnostic ions are also detected that aid in the confident assignment.
 
+## What about label-free quantification with FlashLFQ? I heard it's really fast.
+
+Label free quantification in MetaMorpheus is really fast. It's really sensitive and accurate too. You can read about it [here](https://www.ncbi.nlm.nih.gov/pubmed/29083185) and [here](https://proteomicsnews.blogspot.com/2018/01/flashlfq-and-metamorpheus-software.html). We recently enabled the software to perform normalization across conditions, bioreps, fractions and technical replicates. It can also do variance stabilization ala [Diffacto](https://www.ncbi.nlm.nih.gov/pubmed/28302922). [Instructions for performing peptide and protein quantification can be found by following this link](https://github.com/smith-chem-wisc/MetaMorpheus/files/2291465/LFQ.with.FlashLFQ.in.MetaMorpheus.pdf).
+
 ## What else does MetaMorpheus do?
 
 One of the key features that users will immediately take note of is the calibration. Several PTMs have very similar mass. Sulfonation (79.956815) and phosphorylation (79.966331Da) are only 0.009516Da apart. Acetylation (42.010565) and trimethylation (42.046950) are only 0.036385Da apart. High-quality calibration can make all the difference in the world in accurately discovering and identifying PTMs.  
