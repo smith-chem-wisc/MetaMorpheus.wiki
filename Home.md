@@ -16,7 +16,7 @@ It does. MetaMorpheus uses very high stringency standards. The narrowest possibl
 
 ## What about label-free quantification with FlashLFQ? I heard it's really fast.
 
-Label free quantification in MetaMorpheus is really fast. It's really sensitive and accurate too. You can read about it [here](https://www.ncbi.nlm.nih.gov/pubmed/29083185) and [here](https://proteomicsnews.blogspot.com/2018/01/flashlfq-and-metamorpheus-software.html). We recently enabled the software to perform normalization across conditions, bioreps, fractions and technical replicates. It can also do variance stabilization ala [Diffacto](https://www.ncbi.nlm.nih.gov/pubmed/28302922). [Instructions for performing peptide and protein quantification can be found by following this link](https://github.com/smith-chem-wisc/MetaMorpheus/files/2291465/LFQ.with.FlashLFQ.in.MetaMorpheus.pdf).
+Label free quantification in MetaMorpheus is really fast. It's really sensitive and accurate too. You can read about it [here](https://www.ncbi.nlm.nih.gov/pubmed/29083185) and [here](https://proteomicsnews.blogspot.com/2018/01/flashlfq-and-metamorpheus-software.html). We recently enabled the software to perform normalization across conditions, bioreps, fractions and technical replicates. It can also do variance stabilization ala [Diffacto](https://www.ncbi.nlm.nih.gov/pubmed/28302922). Instructions for performing peptide and protein quantification can be found by [following this link](https://github.com/smith-chem-wisc/MetaMorpheus/files/2291465/LFQ.with.FlashLFQ.in.MetaMorpheus.pdf).
 
 ## What else does MetaMorpheus do?
 
