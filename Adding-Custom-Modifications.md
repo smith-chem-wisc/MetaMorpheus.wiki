@@ -24,6 +24,6 @@ Each modification contains a number of fields designated by a two letter code (s
    Choose from the following options: Anywhere.; Peptide N-terminal.; N-terminal.; Peptide C-terminal.
    DON'T FORGET THE '.'
 ### * TG   Target (Required)
-   Amino acid letter code capitalized or written out. Muliple targets separated by " or "
+   Amino acid letter code capitalized or written out. Muliple targets separated by " or ". The capital letter 'X' may be used to mean any amino acid.
 ### * //   Break between modifications
 
