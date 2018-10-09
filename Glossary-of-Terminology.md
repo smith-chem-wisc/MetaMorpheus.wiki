@@ -1,6 +1,6 @@
-**All Scores**
+**All Scores**  -- The scores of all the theoretical peptides that were searched against the spectrum. This is only reported if e-Value calculations are specified in the search task.
 
-**BaseSequence**  -- The peptide amino acid sequence without modifications.
+**Base Sequence**  -- The peptide amino acid sequence without modifications.
 
 **Base Sequences Mapped**
 
@@ -8,29 +8,29 @@
 
 **Best Peptide Score**
 
-**Contaminant**
+**Contaminant** -- Specifies if the peptide's parent protein is from a contaminant database, "Y", or not "N". 
 
 **Cumulative Decoy** -- The target/decoy approach for determination of **FDR** yields lists of peptides and proteins matching either target or decoy. These commingled lists are sorted by score. The top scoring decoy match is labeled as 1. Each additional match to decoy is incremented by one. The total count of decoy matches scoring at or above a particular score at any point in the list is reported as **Cumulative Decoy**. **Cumulative Decoy** divided by **Cumulative Target** is the **FDR**.
 
-**Cumulative Decoy Notch**
+**Cumulative Decoy Notch** -- The cumulative number of decoys specific to the specified notch.
 
 **Cumulative Target** -- The target/decoy approach for determination of **FDR** yields lists of peptides and proteins matching either target or decoy. These commingled lists are sorted by score. The top scoring target match is labeled as 1. Each additional match to target is incremented by one. The total count of target matches scoring at or above a particular score at any point in the list is reported as **Cumulative Target**. **Cumulative Decoy** divided by **Cumulative Target** is the **FDR**.
 
-**Cumulative Target Notch**
+**Cumulative Target Notch** -- The cumulative number of targets specific to the specified notch.
 
-**Decoy**
+**Decoy** -- Specifies if the peptide is a decoy peptide "Y", or not "N".
 
 **Decoy/Contaminant/Target** -- Each peptide spectral match, unique peptide and protein is assigned as decoy (D)/contaminant (C)/or target (T). The preference in assignment is D>C>T.
 
-**Delta Score**
+**Delta Score** -- The MetaMorpheus score difference between the reported peptide and the next highest scoring peptide. If the next highest scoring peptide has the same score, both peptides are reported in the same row (ambiguity) and the next highest scoring peptide is used for the delta score. Thus, a delta score of 0 is not possible.
 
 **Different Peak Matches**
 
-**eScore**
+**eScore** -- An expectation score for the PSM (high is good). This is only reported if e-Value calculations are specified in the search task.
 
-**Essential Sequence**
+**Essential Sequence** -- The full sequence containing only database-defined modifications and absent of fixed/variable modifications.
 
-**eValue**
+**eValue** - The expectation value for the PSM (low is good). This is only reported if e-Value calculations are specified in the search task.
 
 **File Name** -- The filename and path that contained the scan used in the identification.
 
@@ -40,13 +40,13 @@
 
 **Gene** -- The gene name associated with the protein.
 
-**Gene Name**
+**Gene Name** -- The gene name associated with the identified peptide's parent protein.
 
-**Improvement Possible** -- The increase in the MetaMorpheus score produced by localization of the modification to the position specified in the FullSequence.
+**Improvement Possible** -- The increase in the MetaMorpheus score produced by localization of the modification to the position specified in the Full Sequence.
 
 **Intensity**
 
-**Localized Scores**
+**Localized Scores** -- If there is no ambiguity (only one peptide was assigned), then there is an attempt to localize the mass difference between the experimental and theoretical precursor masses. This mass difference is "placed" on each possible amino acid, and the resulting peptide score is calculated and reported in this column. Each reported score represents an amino acid (N-to-C) that the mass difference was "localized" to.
 
 **Mass Diff (Da)** -- The absolute mass difference between the observed and theoretical precursor mass. (Calculated as observed-theoretical).
 
@@ -64,27 +64,27 @@
 
 **Matched Ion Intensities** -- The observed intensities for the matched product ions.
 
-**Missed Cleavages** -- Digestion of proteins into peptides by proteases (e.g. trypsin) is occasionally incomplete. Users may specify the number of allowed missed cleavages to compensate for incomplete digestion of proteins. This expands the search space. Commonly, two missed cleavages are allowed. However, observation of missed cleavages should be expected as a rare event.
+**Missed Cleavages** -- Digestion of proteins into peptides by proteases (e.g. trypsin) is occasionally incomplete. Users may specify the number of allowed missed cleavages to compensate for incomplete digestion of proteins. This expands the search space. Commonly, two missed cleavages are allowed. However, observation of missed cleavages should be expected as a rare event. For non-specific digestions, the number of missed cleavages is often reported as (the peptide length - 1).
 
 **Modification Info List**
 
-**Mods**
+**Mods** -- The name(s) of the modification(s) on the peptide.
 
-**Mods Chemical Formulas**
+**Mods Chemical Formulas** -- The chemical formula(s) of the identified modification(s).
 
-**Mods Combined Chemical Formula**
+**Mods Combined Chemical Formula** -- The aggregated chemical formula of all identified modification.
 
 **MS2 Retention Time**
 
 **Next Amino Acid** -- Amino acid in the protein that is next in line on the C-terminal end.
 
-**Notch** -- A narrow mass window in which the is an allowed mass difference between the experimentally observed peptide and the best matching theoretical peptide.
+**Notch** -- A narrow mass window in which the is an allowed mass difference between the experimentally observed peptide and the best matching theoretical peptide. This is an arbitrary number that signifies the notch's category.
 
-**Num Charge States Observed**
+**Num Charge States Observed** -- The number of unique charge states a precursor peptide was found to exist as. Only MS1 evidence is required for an observation.
 
-**Num Experimental Peaks**
+**Num Experimental Peaks** -- The number of experimental peaks (post-peak trimming) in the MS2 scan.
 
-**Num Variable Mods**
+**Num Variable Mods** -- The number of variable modifications matched to a peptide.
 
 **Number of Peptides** -- (Protein Groups Output) -- Number of unique+shared peptides observed that match to the specified protein group.
 
@@ -96,7 +96,7 @@
 
 **Organism**
 
-**Organism Name**
+**Organism Name** -- The database specified organism that the peptide's parent protein originated from.
 
 **Peak Apex Mass Error (ppm)**
 
@@ -116,19 +116,17 @@
 
 **Peak Split Valley RT**
 
-**Peptide Description** -- Same as **Protein Full Name**.
+**Peptide Description** -- A brief statement regarding the peptide's digestion.
 
 **Peptide Monoisotopic Mass** -- The mass of the peptide calculated from atoms in their most abundant isotopic form (12C, 16O, 14N, etc.). This is the uncharged (neutral) mass.
 
-**Peptides Sharing Same Peaks**
-
-**Precursor Charge**
+**Precursor Charge** -- Th charge of the isolated precursor peptide.
 
 **Precursor Mass** -- The neutral (uncharged) mass of the peptide.
 
-**Precursor MZ**
+**Precursor MZ** -- The mass to charge of the isolated precursor peptide. This is not necessarily the selected MZ for isolation.
 
-**Precursor Scan Number**
+**Precursor Scan Number** -- The scan number of the most recent MS1 scan.
 
 **Previous Amino Acid** -- The amino acid in the protein preceding the specified peptide.
 
@@ -144,7 +142,7 @@
 
 **Protein Group**
 
-**Protein Name**
+**Protein Name** -- The full name of the peptide's parent protein.
 
 **Protein QValue**
 
@@ -152,13 +150,13 @@
 
 **PSMs Mapped**
 
-**QValue**
+**QValue** -- The q-value for the identification, calculated as the number of cumulative decoys (false positives) divided by the number of cumulative targets (true positives).
 
-**QValue Notch**
+**QValue Notch** -- The notch specific q-value for the identification, calculated as the number of cumulative notch decoys (false positives) divided by the number of cumulative notch targets (true positives).
 
-**Scan Number** -- The scan number is specified in the header of each scan. The scan number reported usually contains the MS2 data used in the peptide spectral match. 
+**Scan Number** -- The scan number is specified in the header of each scan. The scan number reported usually contains the MS2 data used in the peptide spectral match. It is possible for multiple co-isolated peptides to be matched to the same scan number.
 
-**Scan Retention Time**
+**Scan Retention Time** -- The experimental time (in minutes) that the scan was acquired.
 
 **Score** -- MetaMorpheus score is incremented by one for each matching b- and y-ion. c- and z.-ions are used for ETD. The number after the decimal is the fraction of total peak intensity from the MS2 scan that can be assigned to the particular peptide spectral match.
 
@@ -168,16 +166,16 @@
 
 **Sequence Coverage with Mods**
 
-**Sequence Variations**
+**Sequence Variations** -- Sequence variants identified.
 
 **Shared Peptides** -- (Protein Groups Output) -- Peptides that are shared between multiple proteins in the protein database(s) used for the search are listed.
 
-**Start and End Residues In Protein**
+**Start and End Residues In Protein** -- The one-based amino acid positions of the peptide in the parent protein(s).
 
 **Theoretical MZ**
 
-**Theoreticals Searched**
+**Theoreticals Searched** -- The number of theoretical peptides searched against the spectrum. This is only reported if e-Value calculations are specified in the search task.
 
-**Total Ion Current**
+**Total Ion Current** -- The total ion current of the MS2 spectrum.
 
 **Unique Peptides**-- (Protein Groups Output) -- Peptides that are unique to the listed protein (they can only come from that one protein, based on the database _in silico_ digestion). Currently, peptides that are unique to the group are not listed here; i.e., a protein group with >1 protein will always have 0 unique peptides because they are shared between all proteins in the group.
