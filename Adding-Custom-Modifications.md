@@ -19,7 +19,6 @@ Each modification contains a number of fields designated by a two letter code (s
    This specifies which modification group the modification should be included with. Existing modification types are described [here](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/MT----Modification-Types). The user is free to designate their own type, which creates a separate list.
 ### * NL   Neutral loss (if any)
    Certain PTMs (e.g. phosphorylation) have labile modifications that can be lost during ionization. The peptide parent mass in MS1 may be seen with or with out the modification. Specifying neutral loss tells MetaMorpheus to take this phenomenon into account.
-### * OM   Masses seen in the histogram
 ### * PP   Position of the modification in the polypeptide (Required)
    Choose from the following options: Anywhere.; Peptide N-terminal.; N-terminal.; Peptide C-terminal.
    DON'T FORGET THE '.'
