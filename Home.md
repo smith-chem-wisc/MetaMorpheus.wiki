@@ -1,6 +1,6 @@
 # MetaMorpheus: Why not see all your peptides?
 
-The concept behind MetaMorpheus is simple. A significant percentage of peptides analyzed in bottom-up experiments contain posttranslational or sequence variants. Many search program ignore all of these peptides and look for only unmodified peptides. We discovered a way to identify these peptides with just as much confidence as for unmodified peptides. Now you can have your cake and eat it too!
+The concept behind MetaMorpheus is simple. A significant percentage of peptides analyzed in bottom-up experiments contain post-translational modifications (PTMs) or sequence variants. Many search program ignore all of these peptides and look for only unmodified peptides. We discovered a way to identify these peptides with just as much confidence as for unmodified peptides. Now you can have your cake and eat it too!
 
 ## How does it work?
 
