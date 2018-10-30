@@ -2,9 +2,9 @@
 
 The concept behind MetaMorpheus is simple. A significant percentage of peptides analyzed in bottom-up experiments contain post-translational modifications (PTMs) or sequence variants. Many search program ignore all of these peptides and look for only unmodified peptides. We discovered a way to identify these peptides with just as much confidence as for unmodified peptides. Now you can have your cake and eat it too!
 
-## How does it work?
+## How do I find PTMs?
 
-In a standard search, you only need to use a database that already contains the location of known PTMs. Where do I get such a database you ask? Well, you can get it from the same place you always get your database, [UniProt](https://http://www.uniprot.org/). Go ahead and find the correct database for your organism BUT.....before you download it, change the format to XML.
+You can search with a database that already contains the location of known PTMs. Where does one find such a database? Well, you can get it from the same place you always get your database, [UniProt](https://http://www.uniprot.org/). Go ahead and find the correct database for your organism BUT.....before you download it, change the format to XML instead of FASTA.
 
 ## What about all the PTMs that aren't already in the database?
 
