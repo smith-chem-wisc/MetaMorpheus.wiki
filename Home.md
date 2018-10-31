@@ -4,37 +4,33 @@ The concept behind MetaMorpheus is simple. A significant percentage of peptides 
 
 ## How do I find PTMs?
 
-You can search with a database that already contains the location of known PTMs. Where does one find such a database? Well, you can get it from the same place you always get your database, [UniProt](https://http://www.uniprot.org/). Go ahead and find the correct database for your organism BUT.....before you download it, change the format to XML instead of FASTA.
+You can search with a database that already contains the location of known PTMs. Where does one find such a database? Well, you can get it from the same place you always get your database, [UniProt](https://http://www.uniprot.org/). Go ahead and find the correct database for your organism BUT before you download it, change the format to XML instead of FASTA.
 
 ## What about all the PTMs that aren't already in the database?
 
-MetaMorpheus is the solution to all your woes. It comes prepackaged with a PTM-discovery strategy known as G-PTM-D, which you can read about [here](https://pubs.acs.org/doi/abs/10.1021/acs.jproteome.6b00034). MetaMorpheus finds high-scoring matches between an experimental MS/MS and a theoretical MS/MS where the difference in mass corresponds to a known PTM (e.g 79.97 Da for phosphorylation). MetaMorpheous then annotates the PTM in the protein database so that peptide can have a phosphorylation at all possible locations (e.g. S, T and Y). A second search with the new database uses these modified peptides as theoretical peptides for the search and if the score passes the specified FDR cut-off, then it will be reported in the results. G-PTM-D is not the equivalent of doing a variable modification search! It is much, much faster and more accurate. PTM false discovery rates truly are at or below 1%.
-
-## Does G-PTM-D really work? I don't believe it.
-
-It does. MetaMorpheus uses very high stringency standards. The narrowest possible tolerances for parent and fragment mass are used. Posterior error probability is calculated for each match and a 1% local FDR is required. Moreover, localization of each PTM is attempted and reported. In addition, diagnostic ions are also detected that aid in the confident assignment.
+MetaMorpheus is the solution to all your woes. It comes prepackaged with a PTM-discovery strategy known as G-PTM-D, which you can read about [here](https://pubs.acs.org/doi/abs/10.1021/acs.jproteome.6b00034). MetaMorpheus finds high-scoring matches between an experimental MS/MS and a theoretical MS/MS where the difference in mass corresponds to a known PTM (e.g 79.97 Da for phosphorylation). MetaMorpheus then annotates the PTM in the protein database so that peptide can have a phosphorylation at all possible locations (e.g. S, T and Y). A second search with the new database uses these modified peptides as theoretical peptides for the search and if the score passes the specified FDR cut-off, then it will be reported in the results. G-PTM-D is not the equivalent of doing a variable modification search! It is much, much faster and more accurate. PTM false discovery rates truly are at or below 1%.
 
 ## What about label-free quantification with FlashLFQ? I heard it's really fast.
 
-Label free quantification in MetaMorpheus is really fast. It's really sensitive and accurate too. You can read about it [here](https://www.ncbi.nlm.nih.gov/pubmed/29083185) and [here](https://proteomicsnews.blogspot.com/2018/01/flashlfq-and-metamorpheus-software.html). We recently enabled the software to perform normalization across conditions, bioreps, fractions and technical replicates. It can also do variance stabilization ala [Diffacto](https://www.ncbi.nlm.nih.gov/pubmed/28302922). Instructions for performing peptide and protein quantification can be found by [following this link](https://github.com/smith-chem-wisc/MetaMorpheus/files/2291465/LFQ.with.FlashLFQ.in.MetaMorpheus.pdf).
+Label free quantification in MetaMorpheus is really fast. It's really sensitive and accurate too. You can read about it [here](https://www.ncbi.nlm.nih.gov/pubmed/29083185) and [here](https://proteomicsnews.blogspot.com/2018/01/flashlfq-and-metamorpheus-software.html). We recently enabled the software to perform normalization across conditions, bioreps, fractions and technical replicates. It can also do advanced protein quantification ala [Diffacto](https://www.ncbi.nlm.nih.gov/pubmed/28302922). Instructions for performing peptide and protein quantification can be found by [following this link](https://github.com/smith-chem-wisc/MetaMorpheus/files/2291465/LFQ.with.FlashLFQ.in.MetaMorpheus.pdf).
 
 ## What else does MetaMorpheus do?
 
-One of the key features that users will immediately take note of is the calibration. Several PTMs have very similar mass. Sulfonation (79.956815) and phosphorylation (79.966331Da) are only 0.009516Da apart. Acetylation (42.010565) and trimethylation (42.046950) are only 0.036385Da apart. High-quality calibration can make all the difference in the world in accurately discovering and identifying PTMs.  
+One of the key features that users will immediately take note of is the calibration. Several PTMs have very similar mass. Sulfonation (79.956815) and phosphorylation (79.966331Da) are only 0.009516Da apart. Acetylation (42.010565) and trimethylation (42.046950) are only 0.036385Da apart. High-quality calibration can make all the difference in the world in accurately discovering and identifying PTMs.
 
 ## How do I get started?
 
-* Download a protein database in .XML format from UniProt and drag it onto the MetaMorpheus application. It will go where it needs to go. By the way, there is no need to unzip the database and waste all that hard-drive space. MetaMorpheus reads zipped files.
+* Download a protein database in .XML or .fasta format from UniProt and drag it onto the MetaMorpheus application. It will go where it needs to go. By the way, there is no need to unzip the database and waste all that hard-drive space. MetaMorpheus reads .gz compressed databases.
 * Next, drag a couple .raw or .mzML files onto the MetaMorpheus application. Again, they'll go where they need to go.
 * Click on the "New Search Task" tab. Open up "Some Search Properties" and make the appropriate settings adjustments. 
 * Click on "Post-Search Analysis"and decide if you want to aggregate proteins and quantify peptides. The choice is yours.
-* Click on "Modifications" choose those you want to keep. 
+* Click on "Modifications" choose the variable/fixed mods you want to keep. NOTE: This is not G-PTM-D! Use the G-PTM-D task to discover low-abundance PTMs.
 * Click "Add the Search Task"
 * Finally "Run all tasks!"
 
 ## Don't go far. The search will be over before you know it.
 
-Search results for each file are generated automatically in the folder that contains the original files. Aggregate total PSMs and aggregate unique PSMs are automatically generated. If you selected "Aggregate Proteins" in the "Post Search Analysis" tab, then you will also have that result to look at. 
+Search results for each file are generated automatically in the folder that contains the original files. PSMs and aggregate unique PSMs are automatically generated. If you selected "Construct protein groups" in the "Post Search Analysis" tab, then you will also have that result to look at. 
 
 ## Shouldn't I [calibrate](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Calibration) my files first?
 
@@ -48,13 +44,13 @@ This one takes a little longer. So, go get a cup of coffee.
 
 ## You said I could discover PTMs. How do I do that?
 
-* Simple. Click on "New G-PTM-D Task"
+* Simple. Click on "Discover PTMs"
 * Select the modification that you want to discover.
-* Click on "Add the G-PTM-D Task"
+* Click on "Add the GPTMD Task"
 * Click on "Run All Tasks!"
 
-But.....That only makes the database of PTMs. What you want to do now is:
-* Use that new database in a regular search. If you did things right, this database will appear in the Protein Databases field and be already selected.
+But that only makes the database annotated with possible PTMs. What you want to do now is:
+* Use that new database in a regular search. If you did things right, this database will appear in the Protein Databases in the upper left and be already selected.
 * Follow the directions for a regular search, which are described above.
 
 ## I want to do everything.
@@ -77,8 +73,6 @@ Look no further. Below you will find all the technical details that make MetaMor
 ## Scoring Peptide Matches
 
 ## FDR
-
-## PEP
 
 ## [Parsimony](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Protein-Parsimony-&-Grouping-(Protein-Inference))
 Checking the "Aggregate Proteins" button in the MetaMorpheus "Add Search Task" window constructs the most concise possible list of proteins that could account for all observed peptides ("maximum parsimony"). Peptides are assigned to proteins by the following rules:
