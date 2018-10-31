@@ -80,18 +80,18 @@ Checking the "Aggregate Proteins" button in the MetaMorpheus "Add Search Task" w
 * A peptide that can only be assigned to one protein is a "unique" peptide; this protein is added and all peptides that could be assigned to that protein are assigned to that protein.
 * The remaining unaccounted-for peptides are assigned by the "greedy algorithm", which iteratively chooses a protein by how many peptides it can account for. For instance, if a protein can account for 4 unaccounted-for peptides, this is superior to a protein that would only account for 2 peptides.  If two proteins have the same number of unaccounted-for peptides in the given iteration, the protein with the most total peptides is added. The loop continues until all peptides are accounted for.
 * Any protein that is indistinguishable (i.e., has the same set of peptides) from a protein in the resulting parsimonious list is added to that protein's group.
-* Protein groups are scored by summing the scores of all peptides below 1% FDR belonging to that group (ignoring duplicate base sequences and PTMs). Peptides below 1% FDR are not displayed in the protein groups list.
+* Protein groups are scored by using the highest-scoring PSM below 1% FDR belonging to that group. Peptides below 1% FDR are not displayed in the protein groups list.
 
 
 ## [Quantification](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Quantification)
 
-## Open Modification Searches
+## Open-Mass Searches
 
 ### [Custom Modifications](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Adding-New-Modifications)
-In addition to the small set of UniProt modifications, MetaMorpheus allows using an expanded set of arbitrary user-defined modifications throughout.
+In addition to the set of included modifications, MetaMorpheus allows adding user-defined modifications.
 
 ### Chain and Signal peptides
-Some proteins are present in biological samples as subsequences of the complete sequence specified in the database. Since they are common, and Uniprot lists these protein fragments, we expanded the search functionality to look for those as well.
+Some proteins are present in biological samples as subsequences of the complete sequence specified in the database. Since they are common, and UniProt lists these protein fragments, we expanded the search functionality to look for those as well.
 
 ### Histogram Peak Analysis
-The modification discovery component is enhanced by the automated peak analysis heuristic. Every database search result is analyzed, and for every freqeuntly occuring mass shift (determined by a peak-finding algorithm), an analysis is conducted. The results of the analysis are written in a separate file, and they include the total number of unique peptides associated with the mass shift, the fraction of decoys, mass match with any known entry in the unimod or uniport database, mass match to an amino acid addition/removal combination, mass match to a combination of higher frequency peaks, fraction of localizable targets, localization residues and/or termini, and presence of any modifications in the matched peptides. All of this data can then be used to determine the nature of the peak, and the characteristics of the corresponding modification. 
+The open-mass search is enhanced by automatic mass-difference histogram generation. The mass-difference of each PSM below 1% FDR is used for this analysis. The results of the analysis are written in a separate file, and they include the total number of unique peptides associated with the mass shift, the fraction of decoys, mass match with any known entry in the UniMod or UniProt databases, amino acid addition/removal combination, combination of higher frequency peaks, fraction of localizable targets, localization residues and/or termini, and presence of any modifications in the matched peptides. All of this data can then be used to determine the nature of the mass-difference, and the characteristics of the corresponding modification. 
