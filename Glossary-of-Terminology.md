@@ -176,6 +176,6 @@
 
 **Theoreticals Searched** -- The number of theoretical peptides searched against the spectrum. This is only reported if e-Value calculations are specified in the search task.
 
-**Total Ion Current** -- The total ion current of the MS2 spectrum.
+**Total Ion Current** -- The total ion current of the MS2 spectrum. This is the sum of intensities from every MS2 peak. These intensities can come from fragmentation of multiple precursors depending on the selectivity for fragmentation (aka isolation width) and crowdedness of the MS1 spectrum.
 
 **Unique Peptides**-- (Protein Groups Output) -- Peptides that are unique to the listed protein (they can only come from that one protein, based on the database _in silico_ digestion). Currently, peptides that are unique to the group are not listed here; i.e., a protein group with >1 protein will always have 0 unique peptides because they are shared between all proteins in the group.
