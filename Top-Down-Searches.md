@@ -1,0 +1,16 @@
+Since 0.0.291, MetaMorpheus can search top-down proteomics data. 
+
+### Recommended search settings:
+- Uncheck "Use Provided Precursor"
+- Set "Deconvolution Max Assumed Charge State" to a high value, like 60
+- Turn off "Trim MS2 peaks"
+- Change "Protease" to "top-down"
+- Optional: Change the mass-difference acceptor criterion
+- It is recommended to uncheck all variable modifications. It is best to use an XML protein database (e.g., UniProt) to search for likely mods. Use G-PTM-D to find common unannotated mods, like oxidation, acetylation, etc.
+- Use "No quantification" - quantification doesn't work for top-down yet
+
+
+## To-do list:
+- Biomarker search (searches for truncated proteoforms)
+- Top-down mass calibration
+- Improved monoisotopic mass determination
