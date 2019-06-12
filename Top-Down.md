@@ -1,4 +1,4 @@
-Since 0.0.291, MetaMorpheus can search top-down proteomics data. 
+Since version 0.0.291, MetaMorpheus can search top-down proteomics data. 
 
 ## Recommended search settings:
 - Uncheck "Use Provided Precursor"
