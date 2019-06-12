@@ -13,7 +13,7 @@ The calibration task can take several minutes. Confident peptide identifications
 
 A results file is generated that specifies the median mass difference and interquartile range for PSM delta mass before and after calibration.
 
-A calibrated .mzML file is produced for each input file with the text "-calib" appended to the filename. File format for each .mzML file is version [1.1.O](http://www.psidev.info/mzml_1_0_0%20)
+A calibrated .mzML file is produced for each input file with the text "-calib" appended to the filename. File format for each .mzML file is version [1.1.0](http://www.psidev.info/mzML)
 
 ## Troubleshooting
 Input files are occasionally so badly calibrated that no training points are found. This causes a failure to calibrate. A good remedy to this problem is to increase the parent mass tolerance somewhat. In practice, we often do a standard search of the uncalibrated data using a liberal parent mass tolerance. Then we create a histogram with ppm mass error on the x-axis to see the range of identifications. Then we set the calibration tolerance accordingly.
