@@ -16,3 +16,4 @@ Some example top-down files and a protein database can be found [here](https://u
 - Biomarker search (searches for truncated proteoforms)
 - Top-down mass calibration
 - Improved monoisotopic mass determination
+- Top-down quantification
