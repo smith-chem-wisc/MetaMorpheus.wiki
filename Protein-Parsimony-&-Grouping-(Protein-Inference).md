@@ -1,6 +1,6 @@
 ## Settings
 ### Search Task
-* "Apply Protein Parsimony & Construct Protein Groups" checkbox - constructs protein groups according to the rule of maximum parsimony (Occam's razor).
+* "Apply Protein Parsimony & Construct Protein Groups" checkbox - constructs protein groups according to the rule of maximum parsimony (Occam's razor). This means that the minimum number of protein group will be constructed that can account for all the unambiguous peptides with a Q-Value less than or equal to 0.01. PSMs and peptides which are not used for parsimony still have protein associations listed.
 * "Require at least two peptides to identify protein" checkbox - At least 2 peptides with a Q-Value under 0.01 are required to construct a protein group. PSMs still have a protein association listed in the PSM file even if that protein group only has one peptide (there are no orphan PSMs).
 * "Treat modified peptides as different peptides" checkbox - Modified forms of a peptide base sequence are treated as different for the purposes of parsimony, protein group displays, peptide counts, etc. You should check this if two proteins in an XML database are distinguished by a modification.
 
@@ -24,10 +24,15 @@ Output is located in the ProteinGroups .tsv file and can be opened with Excel, N
 * Cumulative Decoy - Used for calculating Q-Value. Sum of decoy proteins so far.
 * Q-Value (%)
 
-## Methodology
+## Methodology- Single Protease
 * Indistinguishable proteins are listed; subset and subsumable proteins are not listed in the protein group. 
 * If multiple raw files are searched with "Apply Protein Parsimony & Construct Protein Groups" checked, MetaMorpheus will wait until the end of searching all the raw files to apply parsimony and construct protein groups based on the aggregate results. The upshot is that protein groups are stabilized run-to-run for comparison. 
 * Protein groups are constructed based on a global peptide Q-Value (all PSMs from all raw files are aggregated and the Q-Value cutoff is applied to these aggregated results). Only peptides below a global cutoff at Q-Value 0.01 are used for protein group construction.
+
+## Methodology- Multiple Proteases
+* If multiple raw files from different proteolytic digestions are searched using file specific parameters and the "Apply Protein Parsimony & Construct Protein Groups" box is checked, protein groups are constructed using peptides aggregated from all of the proteolytic digestions.
+* The peptides which are used for protein group construction are determined by the calculation of protease specific Q-Values. All PSMs for a specific protease are aggregated prior to a Q-Value cutoff of 0.01 being applied.
+* The classification of a peptide as shared or unique is dependent on its protease of origin.
 
 ## Further Reading
 For an excellent and complete description of parsimony and the protein inference problem, consult:
