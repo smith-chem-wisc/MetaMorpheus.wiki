@@ -1,6 +1,6 @@
 ## Settings
 ### Search Task
-* "Apply Protein Parsimony & Construct Protein Groups" checkbox - constructs protein groups according to the rule of maximum parsimony (Occam's razor). This means that the minimum number of protein group will be constructed that can account for all the unambiguous peptides with a Q-Value less than or equal to 0.01. PSMs and peptides which are not used for parsimony still have protein associations listed.
+* "Apply Protein Parsimony & Construct Protein Groups" checkbox - constructs protein groups according to the rule of maximum parsimony (Occam's razor). This means that the minimum number of protein groups will be constructed that can account for all the unambiguous peptides with a Q-Value less than or equal to 0.01. PSMs and peptides which are not used for parsimony still have protein associations listed.
 * "Require at least two peptides to identify protein" checkbox - At least 2 peptides with a Q-Value under 0.01 are required to construct a protein group. PSMs still have a protein association listed in the PSM file even if that protein group only has one peptide (there are no orphan PSMs).
 * "Treat modified peptides as different peptides" checkbox - Modified forms of a peptide base sequence are treated as different for the purposes of parsimony, protein group displays, peptide counts, etc. You should check this if two proteins in an XML database are distinguished by a modification.
 
