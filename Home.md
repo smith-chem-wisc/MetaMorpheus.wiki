@@ -1,14 +1,15 @@
-# MetaMorpheus: Why not see all your peptides?
+# MetaMorpheus: Free, Open-Source PTM Discovery
 
-The concept behind MetaMorpheus is simple. A significant percentage of peptides analyzed in bottom-up experiments contain post-translational modifications (PTMs) or sequence variants. Many search program ignore all of these peptides and look for only unmodified peptides. We discovered a way to identify these peptides with just as much confidence as for unmodified peptides. Now you can have your cake and eat it too!
+The concept behind MetaMorpheus is simple. A significant percentage of peptides analyzed in bottom-up experiments contain post-translational modifications (PTMs) or sequence variants. Many search program ignore these peptides and look for only unmodified peptides. We created a way to discover these modified peptides while maintaining quality control (i.e., false discovery rate control).
+
+## How do I get started using MetaMorpheus?
+
 
 ## How do I find PTMs?
-
-You can search with a database that already contains the location of known PTMs. Where does one find such a database? Well, you can get it from the same place you always get your database, [UniProt](https://http://www.uniprot.org/). Go ahead and find the correct database for your organism BUT before you download it, change the format to XML instead of FASTA.
-
-## What about all the PTMs that aren't already in the database?
-
-MetaMorpheus is the solution to all your woes. It comes prepackaged with a PTM-discovery strategy known as G-PTM-D, which you can read about [here](https://pubs.acs.org/doi/abs/10.1021/acs.jproteome.6b00034). MetaMorpheus finds high-scoring matches between an experimental MS/MS and a theoretical MS/MS where the difference in mass corresponds to a known PTM (e.g 79.97 Da for phosphorylation). MetaMorpheus then annotates the PTM in the protein database so that peptide can have a phosphorylation at all possible locations (e.g. S, T and Y). A second search with the new database uses these modified peptides as theoretical peptides for the search and if the score passes the specified FDR cut-off, then it will be reported in the results. G-PTM-D is not the equivalent of doing a variable modification search! It is much, much faster and more accurate. PTM false discovery rates truly are at or below 1%.
+There are several methods of PTM discovery in MetaMorpheus.
+1) **G-PTM search**: You can search with a database that already contains the location of known PTMs. You can get databases which contain PTMs from [UniProt](https://http://www.uniprot.org/). When downloading a list of proteins, select the "XML" format option. If you search with this database, MetaMorpheus will automatically interpret the PTMs found in the UniProt database, and PTM-containing peptides will appear in the search results.
+2) **G-PTM-D search**: MetaMorpheus can also find PTMs that are not annotated in a database. We perform a two-pass search to do this; we refer to this strategy as Global PTM Discovery ([G-PTM-D](https://pubs.acs.org/doi/abs/10.1021/acs.jproteome.6b00034)). The first search finds high-scoring matches between an experimental MS/MS and a theoretical MS/MS where the difference in mass corresponds to a known PTM (e.g 79.97 Da for phosphorylation). MetaMorpheus then annotates the PTM in the protein database so that peptide can have a phosphorylation at all possible locations (e.g. S, T and Y). The second search with the new database uses these modified peptides as theoretical peptides for the search and if the score passes the specified FDR cut-off, then it will be reported in the results.
+3) **Variable modification search**: This is the "old school" way of searching for modifications that most search programs use.
 
 ## What about label-free quantification with FlashLFQ? I heard it's really fast.
 
