@@ -42,6 +42,8 @@
 
 **Gene Name** -- The gene name associated with the identified peptide's parent protein.
 
+**Identified Sequence Variations** -- If the search was conducted using a database containing annotated sequence variants, this column displays the sequence variant that is identified by the PSM or peptide. To be considered as identified, the variant must satisfy one of two conditions. The first condition being that the peptide and variant must intersect creating a base sequence different than that which would be observed by digestion of the canonical, non-variant containing protein. The second condition is that the variant creates a proteolytic cleavage site which results in a peptide sequence that would not exist in the non-variant protein.
+
 **Improvement Possible** -- The increase in the MetaMorpheus score produced by localization of the modification to the position specified in the Full Sequence.
 
 **Intensity**
@@ -169,6 +171,8 @@
 **Sequence Variations** -- Sequence variants identified.
 
 **Shared Peptides** -- (Protein Groups Output) -- Peptides that are shared between multiple proteins in the protein database(s) used for the search are listed.
+
+**Splice Sites** -- If the search was conducted using a database that contains annotated splice sites, this column contains splice sites which the PSM or peptide crossed.
 
 **Start and End Residues In Protein** -- The one-based amino acid positions of the peptide in the parent protein(s).
 
