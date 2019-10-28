@@ -2,9 +2,6 @@
 
 The concept behind MetaMorpheus is simple. A significant percentage of peptides analyzed in bottom-up experiments contain post-translational modifications (PTMs) or sequence variants. Many search program ignore these peptides and look for only unmodified peptides. We created a way to discover these modified peptides while maintaining quality control (i.e., false discovery rate control).
 
-## How do I get started using MetaMorpheus?
-
-
 ## How do I find PTMs?
 There are several methods of PTM discovery in MetaMorpheus.
 1) **G-PTM search**: You can search with a database that already contains the location of known PTMs. You can get databases which contain PTMs from [UniProt](https://http://www.uniprot.org/). When downloading a list of proteins, select the "XML" format option. If you search with this database, MetaMorpheus will automatically interpret the PTMs found in the UniProt database, and PTM-containing peptides will appear in the search results. We call this a [G-PTM search](https://pubs.acs.org/doi/full/10.1021/acs.jproteome.5b00817).
