@@ -2,6 +2,19 @@
 
 The concept behind MetaMorpheus is simple. A significant percentage of peptides analyzed in bottom-up experiments contain post-translational modifications (PTMs) or sequence variants. Many search program ignore these peptides and look for only unmodified peptides. We created a way to discover these modified peptides while maintaining quality control (i.e., false discovery rate control).
 
+## How do I get started?
+The easiest way to try out MetaMorpheus is to run through the [vignette](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Vignettes). The bottom-up CAST mouse vignette is composed of two spectra files of bottom-up mouse samples (.mzML and/or .raw format). Protein databases (.xml.gz format) and MetaMorpheus tasks (.toml format) are also provided for you. Download the whole package and drag the .raw or .mzml files, the .xml.gz files, and the .toml files into MetaMorpheus and click "Run All Tasks".
+
+## How do I perform my own search?
+* Download a protein database in .xml or .fasta format from UniProt and drag it into MetaMorpheus. There is no need to unzip the database. MetaMorpheus reads .gz compressed databases, in addition to uncompressed .xml and .fasta.
+* Next, drag your .raw or .mzML spectra files into MetaMorpheus.
+* Click on the "Search" button. Make appropriate settings adjustments for your data. 
+* Under "Modifications", choose the variable/fixed mods you want. NOTE: This is not G-PTM-D! Use the G-PTM-D task to discover low-abundance PTMs.
+* Click "Add the Search Task"
+* Finally click "Run all tasks!"
+
+By default, search results are written to the folder that contains your spectra files. PSM and peptide outputs are automatically generated. If "Construct protein groups" was enabled (this is enabled by default), then you will also have protein results to look at.
+
 ## How do I find PTMs?
 There are several methods of PTM discovery in MetaMorpheus.
 1) **G-PTM search**: You can search with a database that already contains the location of known PTMs. You can get databases which contain PTMs from [UniProt](https://http://www.uniprot.org/). When downloading a list of proteins, select the "XML" format option. If you search with this database, MetaMorpheus will automatically interpret the PTMs found in the UniProt database, and PTM-containing peptides will appear in the search results. We call this a [G-PTM search](https://pubs.acs.org/doi/full/10.1021/acs.jproteome.5b00817).
@@ -16,32 +29,13 @@ MetaMorpheus's workflow is composed of "tasks". A task is part of a workflow tha
 4) Crosslink search ("XL Search"): This is [MetaMorpheusXL](https://pubs.acs.org/doi/full/10.1021/acs.jproteome.8b00141), an algorithm that identifies crosslinked peptides.
 
 ## What about quantification?
-
 Label-free quantification in MetaMorpheus is performed with [https://github.com/smith-chem-wisc/FlashLFQ](FlashLFQ). You can read about it [here](https://www.ncbi.nlm.nih.gov/pubmed/29083185) and [here](https://proteomicsnews.blogspot.com/2018/01/flashlfq-and-metamorpheus-software.html). We recently enabled the software to perform normalization across conditions, samples, fractions and replicates. To perform intensity normalization, you need to define the [experimental design](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Experimental-Design), create a search task, and then check the box for "Normalize quantification results" in the quantification options.
 
-## How do I get started?
-
-The easiest way to try out MetaMorpheus is to run through the [vignette](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Vignettes). The bottom-up CAST mouse vignette is composed of two spectra files of bottom-up mouse samples (.mzML and/or .raw format). Protein databases (.xml.gz format) and MetaMorpheus tasks (.toml format) are also provided for you. Download the whole package and drag the .raw or .mzml files, the .xml.gz files, and the .toml files into MetaMorpheus and click "Run All Tasks".
-
-## How do I perform my own search?
-
-* Download a protein database in .xml or .fasta format from UniProt and drag it into MetaMorpheus. There is no need to unzip the database. MetaMorpheus reads .gz compressed databases, in addition to uncompressed .xml and .fasta.
-* Next, drag your .raw or .mzML spectra files into MetaMorpheus.
-* Click on the "Search" button. Make appropriate settings adjustments for your data. 
-* Under "Modifications", choose the variable/fixed mods you want. NOTE: This is not G-PTM-D! Use the G-PTM-D task to discover low-abundance PTMs.
-* Click "Add the Search Task"
-* Finally click "Run all tasks!"
-
-By default, search results are written to the folder that contains your spectra files. PSM and peptide outputs are automatically generated. If "Construct protein groups" was enabled (this is enabled by default), then you will also have protein results to look at.
-
 ## How does MetaMorpheus deal with [contaminants](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Contaminants)?
-
 MetaMorpheus has the ability to search with multiple database files in a single search. These can be any combination of .fasta and .xml.  You can use [a list of contaminants from the Max Planck Institute](http://www.coxdocs.org/doku.php?id=maxquant:start_downloads.htm) by clicking "Add Default Contaminants" within MetaMorpheus, download an [existing database of contaminants](https://www.crapome.org/), or create your own contaminant database based on the type of sample you are analyzing. Once the contaminants database has been dragged into to MetaMorpheus, check the box marked "Contaminant". During the search, any peptide matching a contaminant protein gets marked as a contaminant.
 
 ## I want to know more about how MetaMorpheus works.
-
 MetaMorpheus's Wiki is a resource available to you to explain the inner workings of the software program. We are gradually expanding the documentation contained in the Wiki. Additionally, you may browse the codebase if you're familiar with the C# programming language.
 
 ## I have a suggestion or need help.
-
 If you have an issue or a question, please click on the "[Issues](https://github.com/smith-chem-wisc/MetaMorpheus/issues)" tab of this GitHub repository and let us know. You may also email the developers at mm_support@chem.wisc.edu. The latter option is better if you want to keep your communication with us private. Creating an issue is helpful, though, because it helps the developers keep a to-do list and creates a community around MetaMorpheus.
