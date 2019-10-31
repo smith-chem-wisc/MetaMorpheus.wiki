@@ -3,7 +3,7 @@ There are two methods to add a new modification to MetaMorpheus: via the graphic
 
 ## Modification properties
 * **ID** - This is the modification's name.
-* Modification type - This specifies which category the modification belongs to. Some existing modification types include "Common Biological", "Common Artifact", etc. The user is free to designate their own type, which creates a separate list.
+* **Modification type** - This specifies which category the modification belongs to. Some existing modification types include "Common Biological", "Common Artifact", etc. The user is free to designate their own type, which creates a separate list.
 * **Motif target** - Amino acid letter code, capitalized. The capital letter 'X' may be used to mean any amino acid. Multiple-letter motifs are allowed, but only one amino acid is the "target" amino acid and should be capitalized. For example, "Ykk" would place the modification on any tyrosine residue that is followed by two lysines.
 * **Chemical formula** - This is the chemical formula of the added or removed atoms. Either the chemical formula or the modification's monoisotopic mass must be specified. A particular isotope of the element can be specified in curly braces following the element name. For example, carbon-13 is written as C{13}. The number of atoms is specified after the closing brace. Five carbon-13 atoms is written as C{13}5. 
 * **Monoisotopic mass** - The mass shift produced by the modification. Use at least 5 decimal places. This will override the chemical formula. This is because there are cases where the mass of the mod and the mass shift from the mod are different (e.g. trimethylation has mass of 43 Da but mass shift from trimethylation is 42 Da).
