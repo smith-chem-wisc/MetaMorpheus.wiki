@@ -2,20 +2,22 @@
 ## Identification of MS-Cleavable and Non-Cleavable Chemically Crosslinked Peptides with MetaMorpheus
 ## Manual and Test data could be found here: [https://uwmadison.box.com/v/MetaMorpheusXL](https://uwmadison.box.com/v/MetaMorpheusXL)
 ### Quick Start
-1.	Download the certain version of MetaMorpheus from https://github.com/smith-chem-wisc/MetaMorpheus/releases, ‘MetaMorpheusGuiDotNetFrameworkAppveyor.zip’ (or ‘MetaMorpheusInstaller.msi’) was suggested for Windows users. 
-2.	Extract the .zip file to any folder. There is no need to install it in Windows system. (Or click the .msi file to install it.) Find the icon ‘MetaMorpheusGUI.exe’ and double click will open it. 
-3.	Click the ‘New XL Task’ will lead to set the parameter for cross-link search. Detailed parameter description as follows. Then ‘Add the XLSearch Task’ to the Tasks panel of the main window.
+1.	Download the certain version of MetaMorpheus from https://github.com/smith-chem-wisc/MetaMorpheus/releases, install by double click ‘MetaMorpheusInstaller.msi’. (You can also download 'MetaMorpheusGuiDotNetFrameworkAppveyor.zip' and extract the .zip file to any folder. Then find the icon ‘MetaMorpheusGUI.exe’ and a double click will open it. )
+2.	Click the ‘New XL Task’ will lead to set the parameter for cross-link search. Detailed parameter description as follows. Then ‘Add the XLSearch Task’ to the Tasks panel of the main window.
+
+Top panel:
+* Dissociation Type: What fragmentation method is used for MS2 scan.
+* Child Scan Dissociation: If use combined fragmentation methods, choose this for the other fragmentation method. (For example, if use HCD trigger ETD, set Dissociation Type: HCD, Child Scan Dissociation: ETD). We realize that in rare cases data sets could not be correctly read in, please contact developer for help. 
+* Search Top matches: The ion-indexed open search will give a list of candidate peptides per MS2 scan. the number here is to limit the number of candidates for crosslink search. 
 
 Crosslink Search panel:
-* Crosslink Precursor mass tolerance: Set Cross-link peptides total precursor mass tolerance.
-* Cross linker Type: choose the cross-linker the data used. If choose ‘UserDefined’, you need to specify the cross-linker information by yourself. We have provided a [user guide to help you create your own crosslinker](https://github.com/smith-chem-wisc/MetaMorpheus/files/2291438/MetaMorpheusXL.User.Guide_UserDefinedCrosslinker.pdf).
-* Search Top matches: will help to define the number of top matched peptides for the open search. 
+* Cross linker: choose the cross-linker the data used. You can also add novel crosslinker in Main panel -> Data -> Create New Crosslinker.
 
-Search Parameters panel:
-* Ions to search: could be specified to the data type. (HCD, ETD or EthCD)
-
-Modification panel:
-* Database Localized’ ‘Localize All Modifications’ is specially to include possible modifications with known positions.
+Search Parameters Panel & Modifications Panel:
+* Similar to the parameters in Search Task, please check the definition there. 
 
 4.	Drag your Database and Data files to MetaMorpheus and ‘Run All tasks’. The results will be in the same folder as the data files. 
 5.	If you have any problem, you can look through the wiki of the Github project or leave a message to the developers.
+
+You may or may not want to cite the paper:
+Lu, Lei, Robert J. Millikin, Stefan K. Solntsev, Zach Rolfs, Mark Scalf, Michael R. Shortreed, and Lloyd M. Smith. "Identification of MS-Cleavable and Noncleavable Chemically Cross-Linked Peptides with MetaMorpheus." Journal of proteome research 17, no. 7 (2018): 2370-2376.
