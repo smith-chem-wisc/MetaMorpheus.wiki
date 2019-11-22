@@ -3,7 +3,7 @@
 The concept behind MetaMorpheus is simple. A significant percentage of peptides analyzed in bottom-up experiments contain post-translational modifications (PTMs) or sequence variants. Many search program ignore these peptides and look for only unmodified peptides. We created a way to discover these modified peptides while maintaining quality control (i.e., false discovery rate control).
 
 ## How do I get started?
-The easiest way to try out MetaMorpheus is to run through the [vignette](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Vignettes). The bottom-up CAST mouse vignette is composed of two spectra files of bottom-up mouse samples (.mzML and/or .raw format). Protein databases (.xml.gz format) and MetaMorpheus tasks (.toml format) are also provided for you. Download the whole package and drag the .raw or .mzml files, the .xml.gz files, and the .toml files into MetaMorpheus and click "Run All Tasks".
+The easiest way to try out MetaMorpheus is to run through the [bottom-up mouse vignette](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Vignette:-Bottom-up-mouse). The bottom-up CAST mouse vignette is composed of two spectra files of bottom-up mouse samples (.mzML and/or .raw format). Protein databases (.xml.gz format) and MetaMorpheus tasks (.toml format) are also provided for you. Download the whole package and drag the .raw or .mzml files, the .xml.gz files, and the .toml files into MetaMorpheus and click "Run All Tasks".
 
 ## How do I perform my own search?
 * Download a protein database in .xml or .fasta format from UniProt and drag it into MetaMorpheus. There is no need to unzip the database. MetaMorpheus reads .gz compressed databases, in addition to uncompressed .xml and .fasta.
