@@ -1,4 +1,3 @@
-# Getting started with MetaMorpheus
 ## Overview
 This page will walk you through using the MetaMorpheus graphical user interface (GUI) with a standard set of files we have provided for you. This tutorial assumes you're running Microsoft Windows; Windows is required to use the GUI. However, the command-line version can be used on Windows, Linux, or OSX.
 
