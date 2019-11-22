@@ -1,4 +1,9 @@
 This page provides a numerical list of the available settings and their functions within the MetaMorpheus Search Task GUI. Its purpose is to assist new users as they navigate the GUI. The explanation for each setting is present both here and within the GUI by hovering over any given parameter. 
+It is organized into four sections:
+-Basic Options
+-Advanced Options: File Loading Parameters
+-Advanced Options: Search Parameters
+-Advanced Options: Post-Search Analysis
 
 ### Basic Options
 ![](https://user-images.githubusercontent.com/16883585/69464073-fc4b0900-0d42-11ea-8ab3-008068967629.png)
