@@ -9,7 +9,7 @@ Then, download the vignette files from here: https://uwmadison.app.box.com/s/2u4
 ## Using MetaMorpheus
 **1. Open MetaMorpheus** from the start menu.
 
-**2. Add the .raw spectra files and the UniProt .xml.gz protein databases** you just downloaded into MetaMorpheus, by drag-and-drop or by clicking the "Add" buttons in the GUI.
+**2. Add the .raw spectra files and the UniProt .xml.gz protein databases** you just downloaded into MetaMorpheus, by drag-and-drop or by clicking the "Add" buttons in MetaMorpheus.
 
 **3. Add a series of Tasks to make a workflow** for MetaMorpheus to follow. To do this, drag the five .toml files (these files store MetaMorpheus's search parameters) into the application.
 
