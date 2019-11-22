@@ -16,6 +16,9 @@ Crosslink Search panel:
 Search Parameters Panel & Modifications Panel:
 * Similar to the parameters in Search Task, please check the definition there. 
 
+Output Parameters panel:
+* Write .pep.XML will generate .pep.XML file for [ProXL](https://github.com/yeastrc/proxl-web-app), which is a cool web-based program for visualizing results. 
+
 4.	Drag your Database and Data files to MetaMorpheus and ‘Run All tasks’. The results will be in the same folder as the data files. 
 5.	If you have any problem, you can look through the wiki of the Github project or leave a message to the developers.
 
