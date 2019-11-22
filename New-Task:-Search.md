@@ -2,10 +2,10 @@ This page provides a numerical list of the available settings and their function
 
 It is organized into four sections:
 
--Basic Options
--Advanced Options: File Loading Parameters
--Advanced Options: Search Parameters
--Advanced Options: Post-Search Analysis
+1. Basic Options
+2. Advanced Options: File Loading Parameters
+3. Advanced Options: Search Parameters
+4. Advanced Options: Post-Search Analysis
 
 ### Basic Options
 ![](https://user-images.githubusercontent.com/16883585/69464073-fc4b0900-0d42-11ea-8ab3-008068967629.png)
