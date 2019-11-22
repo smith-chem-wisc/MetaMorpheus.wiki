@@ -1,9 +1,9 @@
 # MetaMorpheus: Free, Open-Source PTM Discovery
 
-[Calibration Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Calibration)
-[G-PTM D Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/G-PTM-D:-Global-Post-translational-Modification-Discovery)
-[Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/New-Search-Task:-Assumed-Spectral-Data-Parameters)
-[Crosslink Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/NewTask:-Crosslink-Search)
+* [Calibration Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Calibration): Calibrate raw data, always give more and better identifications.
+* [G-PTM D Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/G-PTM-D:-Global-Post-translational-Modification-Discovery): Find as many PTMs as possible.
+* [Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/New-Search-Task:-Assumed-Spectral-Data-Parameters): Search raw data with classic search, ion-indexed modern search, semispecific search, non-specific search
+* [Crosslink Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/NewTask:-Crosslink-Search): Search crosslinked peptides with cleavable or non-cleavable crosslinkers.
 
 The concept behind MetaMorpheus is simple. A significant percentage of peptides analyzed in bottom-up experiments contain post-translational modifications (PTMs) or sequence variants. Many search program ignore these peptides and look for only unmodified peptides. We created a way to discover these modified peptides while maintaining quality control (i.e., false discovery rate control).
 
