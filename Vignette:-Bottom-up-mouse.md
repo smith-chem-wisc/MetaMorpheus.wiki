@@ -31,4 +31,4 @@ As the third task completes, open the results.txt files for the first and third 
 
 As the fifth task completes, open the results.txt files for the third and fifth tasks. Observe the increase in the number of confident PSMs identified due to discovered PTM-containing peptides.
 
-To view your results files from all the tasks, click the "Open" button next to the text box which specifies the output folder. The subfolders include the results from each task (for example, the search task writes PSM results, the calibration task writes calibrated .mzML files, and the G-PTM-D task writes the .xml database with PTM annotations).
+To view your results files from all the tasks, click the "Open" button next to the text box which specifies the output folder. The subfolders include the results from each task (for example, the search task writes PSM results, the calibration task writes calibrated .mzML files, and the G-PTM-D task writes the .xml database with PTM annotations). The "Task Settings" folder writes the settings that you performed the search(es) with to .toml files. These .toml files can be dragged-and-dropped into MetaMorpheus to re-use search settings.
