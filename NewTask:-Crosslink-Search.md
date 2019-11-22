@@ -19,8 +19,8 @@ Search Parameters Panel & Modifications Panel:
 Output Parameters panel:
 * Write .pep.XML will generate .pep.XML file for [ProXL](https://github.com/yeastrc/proxl-web-app), which is a cool web-based program for visualizing results. 
 
-4.	Drag your Database and Data files to MetaMorpheus and ‘Run All tasks’. The results will be in the same folder as the data files. 
-5.	If you have any problem, you can look through the wiki of the Github project or leave a message to the developers.
+3.	Drag your Database and Data files to MetaMorpheus and ‘Run All tasks’. The results will be in the same folder as the data files. 
+4.	If you have any suggestions or problems, you can leave a message to the developers, we appreciate any help from you to improve the software program.
 
 You may or may not want to cite the paper:
 Lu, Lei, Robert J. Millikin, Stefan K. Solntsev, Zach Rolfs, Mark Scalf, Michael R. Shortreed, and Lloyd M. Smith. "Identification of MS-Cleavable and Noncleavable Chemically Cross-Linked Peptides with MetaMorpheus." Journal of proteome research 17, no. 7 (2018): 2370-2376.
