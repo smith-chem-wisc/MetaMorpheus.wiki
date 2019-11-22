@@ -1,9 +1,7 @@
-There are three levels of ambiguity available for matches to an MS2 scan. Level 2 is default and Level 3 is optional. Level 1 is not currently implemented but may be in a future version.
+As with any proteomics search algorithm, ambiguities will arise for matches to certain MS2 scans. 
 
+The default setting in MetaMorpheus is to report all legal peptides that tie for the highest score, and then report all possible proteins from which those peptides may have originated.
 
-
-Level 1: Report all peptide matches independent of score. This would be any peptide within the parent mass tolerance, regardless of the number of matching fragments.
-
-Level 2: Report all legal peptides that tie for the highest score. (Default)
-
-Level 3: Report a single peptide in the event of a tie, but includes all possible proteins that peptide may have originated from. (Use this level by unselecting "Report All Ambiguity" in SearchTask -> Search Parameters -> Ambiguity Parameters)
+Another option is to report only a single peptide in the event of a tie (random as to which one gets listed), and then include all possible proteins from which that peptide may have originated. (To choose this option for your search:  unselect the checkbox named "Report PSM Ambiguity" which can be found in SearchTask -> Search Parameters -> Ambiguity Parameters.) 
+ 
+A third possibility, which is not currently implemented in MetaMorpheus but could be in a future version, is to report all peptide matches independent of score. This would be any peptide within the parent mass tolerance, regardless of the number of matching fragments.
