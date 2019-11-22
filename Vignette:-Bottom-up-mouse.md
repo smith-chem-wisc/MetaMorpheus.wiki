@@ -7,7 +7,7 @@ First, click [this link](https://github.com/smith-chem-wisc/MetaMorpheus/release
 Then, download the vignette files from here: https://uwmadison.app.box.com/s/2u42qp0b8jllywqzeungmjj04gplw5in
 
 ## Using MetaMorpheus
-**1. Open MetaMorpheus** from the start menu
+**1. Open MetaMorpheus** from the start menu.
 
 **2. Add the .raw spectra files and the UniProt .xml.gz protein databases** you just downloaded into MetaMorpheus, by drag-and-drop or by clicking the "Add" buttons in the GUI.
 
