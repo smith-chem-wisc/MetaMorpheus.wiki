@@ -1,6 +1,3 @@
-<p align="center">
-<img src="https://user-images.githubusercontent.com/16841846/30335989-6463b134-97a9-11e7-9935-5697d5676d5c.png" width="600">
-</p>
 ## This page provides a numerical list of the available settings and their functions within the MetaMorpheus Search Task GUI. Its purpose is to assist new users as they navigate the GUI. The explanation for each setting is present both here and within the GUI by hovering over any given parameter. 
 
 ### Basic Options
