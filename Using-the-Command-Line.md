@@ -31,7 +31,7 @@ Preferably, when specifying a filepath, use the absolute file path inside of quo
 
 **Example:**
 
-`CMD.exe -d "C:\MyFolder\myDatabase.fasta" -t "\home\myfolder\myTask1.toml" "\home\myfolder\myTask2.toml" -s "C:\MyFolder\mySpectraFile.mzML"
+`CMD.exe -d "C:\MyFolder\myDatabase.fasta" -t "\home\myfolder\myTask1.toml" "\home\myfolder\myTask2.toml" -s "C:\MyFolder\mySpectraFile.mzML"`
 
 ## Linux
 MetaMorpheus is best run in Linux via .NET Core. The current MetaMorpheus version requires .NET Core 2.1. You can also use Mono, though historically there have been RAM issues. 
@@ -40,4 +40,4 @@ You can run the .NET Core version of MetaMorpheus with the "dotnet CMD.dll" comm
 
 **Example:**
 
-`dotnet CMD.dll -d "\home\myfolder\mydatabase.fasta" -t "\home\myfolder\myTask1.toml" "\home\myfolder\myTask2.toml" -s "\home\mySpectraFile.mzML"
+`dotnet CMD.dll -d "\home\myfolder\mydatabase.fasta" -t "\home\myfolder\myTask1.toml" "\home\myfolder\myTask2.toml" -s "\home\mySpectraFile.mzML"`
