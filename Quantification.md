@@ -15,7 +15,7 @@ FlashLFQ outputs several text files, described here. The .tsv files are convenie
 
 *AllQuantifiedPeptides.tsv* - Peptide intensities are summed by full sequence; this makes it convenient to compare modified peptidoform intensities across runs. For each identified peptide, FlashLFQ finds the apex intensities for all relevant charge states within a narrow retention time window around the identification. FlashLFQ finds the highest apex intensity and then sums all the isotopic forms for that charge state. This single value is reported in the QuantifiedPeptides.tsv file. Note, this intensity is not a peak area or integration across multiple charge states and the full retention time. It is a charge state at a single time.
 
-*AllQuantifiedProteins.tsv* - Lists protein accession and in the future will include gene and organism if the TSV contains it. The intensity is either a) the sum of the 3 most intense peptides or b) (Advanced protein quant) a weighted-average of the intensities of the peptides assigned to the protein. The weights are determined by how well the peptide co-varies with the other peptides assigned to that protein. See Diffacto.
+*AllProteins.tsv* - Lists protein accessions, peptides, and protein intensities. The intensity is the sum of the 3 most intense peptides.
 
 ## SILAC/SILAM Quantification
 Stable isotope labels can be searched and quantified using FlashLFQ in MetaMorpheus.
