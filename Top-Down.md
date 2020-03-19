@@ -1,5 +1,5 @@
 Since version 0.0.291, MetaMorpheus can search top-down proteomics data. 
-Currently, the top-down search in MetaMropheus doesn't search truncation.
+Currently, the top-down search in MetaMorpheus doesn't search for truncated proteoforms.
 
 ## Recommended search settings:
 - Change "Protease" to "top-down"
