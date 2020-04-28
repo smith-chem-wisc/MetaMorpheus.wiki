@@ -8,38 +8,3 @@ The ‘glycol_psm.tsv’ contains all the glycopeptide spectrum matches; ‘sing
 Details about the ‘glycol_psm.tsv’ information is in results table.
 6.	To view glycopeptide spectrum match. Open MetaMorpheus -> Data -> MetaDraw, drag one data file and the  ‘glycol_psm.tsv’ file, click load button. After data is loaded, click the peptide sequence, and the peptide spectrum annotation will show up. Currently, MetaDraw can only load one MS data file each time.
 7.	If you have any problem, you can look through the wiki of the Github project or leave a message to the developers.
-
-
-	Default	Comments
-GlycoSearch Parameters
-∆	GlycanDatabasefile 	 "OGlycan.gdb"	Glycan Database
-∆	IsOGlycoSearch 	 true	Otherwise, N-glyco search
-	OxoniumIonFilt 	 true	Filtered by Oxonium Ion 204
-	GlycoSearchTopNum 	50	Number of peptide candidate
-∆	MaximumOGlycanAllowed 	4	Maximum O-glycan per peptide allowed
-CommonParameters
-	MaxThreadsToUsePerFile 	-	For parallel the search. The larger the better. Equal or small than the number of cores of the computer.
-	ListOfModsFixed 	Carbamidomethyl on C	
-	ListOfModsVariable 	Oxidation on M	
-	DoPrecursorDeconvolution 	 true	
-	UseProvidedPrecursorInfo 	 true	
-∆	TotalPartitions 	1	Partition a large database to limit the RAM usage 
-	ProductMassTolerance 	 "±20.0000 PPM"	
-	PrecursorMassTolerance 	 "±10.0000 PPM"	
-	ScoreCutoff 	3	least score of a matched peptide
-	NumberOfPeaksToKeepPerWindow 	1000	
-	MinimumAllowedIntensityRatioToBasePeak 	0.01	
-	TrimMs1Peaks 	 false	
-	TrimMsMsPeaks 	 false	
-∆	DissociationType 	 "HCD"	The fragmentation type of first fragmented scan of a selected precursor
-∆	MS2ChildScanDissociationType 	 "EThcD"	The fragmentation type of second fragmented scan of a selected precursor
-Digestion Parameters
-∆	MaxMissedCleavages 	3	
-	InitiatorMethionineBehavior 	 "Variable"	
-	MinPeptideLength 	5	
-	MaxPeptideLength 	60	
-	MaxModificationIsoforms 	1024	
-	MaxModsForPeptide 	2	
-∆	Protease 	 "StcE-trypsin"	
-
-
