@@ -1,3 +1,5 @@
+O-Pair Search is a new approach to identify O-glycopeptides and localize O-glycosites. Using paired collision- and electron-based dissociation spectra, O-Pair Search identifies O-glycopeptides using an ion-indexed open modification search and localizes O-glycosites using graph theory and probability-based localization. O-Pair Search reduces search times more than 2,000-fold compared to current O-glycopeptide processing software, while defining O-glycosite localization confidence levels and generating more O-glycopeptide identifications.
+
 # Quick Start with test files
 1.	Install .NET Core 3.1 Runtime from Microsoft for Windows system. https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-3.1.2-windows-x64-installer 
 2.	Download the certain version of MetaMorpheus from https://github.com/smith-chem-wisc/MetaMorpheus/releases,  MetaMorpheusInstaller.msi. Double click the .msi file to install it. If you already have MetaMorpheus installed, try to update it to the newest version.
