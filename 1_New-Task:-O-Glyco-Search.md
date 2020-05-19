@@ -11,3 +11,6 @@ Details about the ‘glycol_psm.tsv’ information is in results table.
 5.	Open the glycol_psm.tsv’ with Excel, each row is describing one GlycoPSM. Please filter the GlycoPSMs with Target to be true and filter QValue with a threshold (most commonly, we keep Target GlycoPSMs with QValue < 0.01). 
 6.	To view glycopeptide spectrum match. Open MetaMorpheus -> Data -> MetaDraw, drag one data file and the ‘glycol_psm.tsv’ file, click load button. After data is loaded, click the peptide sequence, and the peptide spectrum annotation will show up. Currently, MetaDraw can only load one MS data file each time.
 7.	If you have any problem, you can look through the wiki of the Github project or leave a message to the developers by github or emails. All your questions will be answered in 24 h.
+
+# Vignette
+Bottom-up mucins: https://uwmadison.box.com/s/ifuuy3nag8o4ill4qmx8u29pm123f9zw
