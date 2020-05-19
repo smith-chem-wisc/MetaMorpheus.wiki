@@ -1,7 +1,7 @@
 # MetaMorpheusXL
-## Identification of MS-Cleavable and Non-Cleavable Chemically Crosslinked Peptides with MetaMorpheus
-## Manual and Test data could be found here: [https://uwmadison.box.com/v/MetaMorpheusXL](https://uwmadison.box.com/v/MetaMorpheusXL)
-### Quick Start
+### Identification of MS-Cleavable and Non-Cleavable Chemically Crosslinked Peptides with MetaMorpheus
+### Manual and Test data could be found here: [https://uwmadison.box.com/v/MetaMorpheusXL](https://uwmadison.box.com/v/MetaMorpheusXL)
+# Quick Start
 1.	Download the certain version of MetaMorpheus from https://github.com/smith-chem-wisc/MetaMorpheus/releases, install by double click ‘MetaMorpheusInstaller.msi’. (You can also download 'MetaMorpheusGuiDotNetFrameworkAppveyor.zip' and extract the .zip file to any folder. Then find the icon ‘MetaMorpheusGUI.exe’ and a double click will open it. )
 2.	Click the ‘New XL Task’ will lead to set the parameter for cross-link search. Detailed parameter description as follows. Then ‘Add the XLSearch Task’ to the Tasks panel of the main window.
 
