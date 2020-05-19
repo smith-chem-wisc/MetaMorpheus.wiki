@@ -24,3 +24,6 @@ Output Parameters panel:
 
 You may or may not want to cite the paper:
 Lu, Lei, Robert J. Millikin, Stefan K. Solntsev, Zach Rolfs, Mark Scalf, Michael R. Shortreed, and Lloyd M. Smith. "Identification of MS-Cleavable and Noncleavable Chemically Cross-Linked Peptides with MetaMorpheus." Journal of proteome research 17, no. 7 (2018): 2370-2376.
+
+# Vignette
+Bottom-up E. coli ribosome and yeast Pol2: https://uwmadison.app.box.com/v/MetaMorpheusXL
