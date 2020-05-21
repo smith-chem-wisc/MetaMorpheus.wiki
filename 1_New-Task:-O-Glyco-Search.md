@@ -15,16 +15,22 @@ Details about the ‘glyco_psm.tsv’ information is in results table.
 Bottom-up mucins: https://uwmadison.box.com/s/ifuuy3nag8o4ill4qmx8u29pm123f9zw
 
 # Glycan Databases
+
 Users can add their own database for special purpose.
+
 Start MetaMorpheus -> Data -> Open Data with mods/data files -> go to folder ...\MetaMorpheus\Data\OGlycan, paste your own glycan database file here -> Restart MetaMorpheus -> You will see your own database.
 
 You can follow the exist glycan database files to create the new glycan database files. 
+
 The database file should follow the following format:
+
     Composition based: HexNAc(1)Hex(1)Fuc(1). This is compitable with Byonic
     Structure based: (N(H)(F)). This is compitable with pGlyco2.
 
 The program currently support the following monosaccharides. 
+
 {"Hex"},{"HexNAc"},{"NeuAc"},{"NeuGc"},{"Fuc"},{"Phospho"},{"Sulfo"},{"Na"},{"Ac"},{"Xylose" }
+
 (If there are special requirement, please contact the developers)
 
 
