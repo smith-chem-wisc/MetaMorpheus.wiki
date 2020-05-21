@@ -18,7 +18,7 @@ Bottom-up mucins: https://uwmadison.box.com/s/ifuuy3nag8o4ill4qmx8u29pm123f9zw
 
 Users can add their own database for special purpose.
 
-Start MetaMorpheus -> Data -> Open Data with mods/data files -> go to folder ...\MetaMorpheus\Data\OGlycan, paste your own glycan database file here -> Restart MetaMorpheus -> You will see your own database.
+Start MetaMorpheus -> Data -> Open Data with mods/data files -> go to folder ...\MetaMorpheus\Mods_Glycan\OGlycan, paste your own glycan database file here -> Restart MetaMorpheus -> You will see your own database.
 
 You can follow the exist glycan database files to create the new glycan database files. 
 
