@@ -49,6 +49,7 @@ Formylation M
 
 All potential glycan localizations: for unlocalized O-Glycans, show all potential the glycan on potential glycosites.
 AllSiteSpecificLocalizationProbability: provide the site probability for every possible site.
+
 Those are mainly for level 2 and level 3 ids. For example:
 Peptide Base Sequence: STNASTVPFRNPDENSR
 GlycanLocalizationLevel: Level2
