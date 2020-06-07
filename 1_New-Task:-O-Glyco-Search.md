@@ -45,7 +45,7 @@ SuccinylHex U
 Formylation M
 (If there are special requirement, please contact the developers)
 
-#Output
+# Output
 
 All potential glycan localizations: for unlocalized O-Glycans, show all potential the glycan on potential glycosites.
 AllSiteSpecificLocalizationProbability: provide the site probability for every possible site.
