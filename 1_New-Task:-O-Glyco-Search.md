@@ -12,7 +12,7 @@ Details about the ‘glyco_psm.tsv’ information is in results table.
 7.	If you have any problem, you can look through the wiki of the Github project or leave a message to the developers by [github](https://github.com/smith-chem-wisc/MetaMorpheus/issues) or email mm_support@chem.wisc.edu. All your questions will be answered in 24 h.
 
 # Vignette
-Bottom-up mucins: https://uwmadison.box.com/s/ifuuy3nag8o4ill4qmx8u29pm123f9zw
+Bottom-up mucins: https://drive.google.com/drive/folders/1_xAcH1k2Bqf-IyTAsUsK_WuM9o0qKj3Y?usp=sharing
 
 # Glycan Databases
 
