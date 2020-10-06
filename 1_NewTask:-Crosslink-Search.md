@@ -1,9 +1,9 @@
 # MetaMorpheusXL
 ### Identification of MS-Cleavable and Non-Cleavable Chemically Crosslinked Peptides with MetaMorpheus
-### Manual and Test data could be found here: [Google Drive](https://drive.google.com/drive/folders/1juY5-S1EU3QCgiB-l_dV_LnmZ-0zEHvy?usp=sharing)
+### Manual and Test data could be found here: [Click me](https://drive.google.com/drive/folders/1juY5-S1EU3QCgiB-l_dV_LnmZ-0zEHvy?usp=sharing)
 # Quick Start
 1.	Download the newest version of MetaMorpheus from https://github.com/smith-chem-wisc/MetaMorpheus/releases, install by double click ‘MetaMorpheusInstaller.msi’.
-2.      Add (Drag) your Database and Data files to MetaMorpheus. The results will be in the same folder as the data files. 
+2.	Add (Drag) your Database and Data files to MetaMorpheus. The results will be in the same folder as the data files. 
 3.	Click the ‘Add XL SEARCH’ will lead to set the parameter for cross-link search. Detailed parameter description as follows. Then ‘Add the XLSearch Task’ to the Tasks panel of the main window. If you have an old .toml file (parameter setting file), you can add (drag) it to MetaMorpheus. 
 
 Crosslink Search panel:
@@ -31,4 +31,4 @@ You may or may not want to cite the paper:
 Lu, Lei, Robert J. Millikin, Stefan K. Solntsev, Zach Rolfs, Mark Scalf, Michael R. Shortreed, and Lloyd M. Smith. "Identification of MS-Cleavable and Noncleavable Chemically Cross-Linked Peptides with MetaMorpheus." Journal of proteome research 17, no. 7 (2018): 2370-2376.(https://pubs.acs.org/doi/10.1021/acs.jproteome.8b00141)
 
 # Vignette
-Bottom-up E. coli ribosome and yeast Pol2: https://drive.google.com/drive/folders/1juY5-S1EU3QCgiB-l_dV_LnmZ-0zEHvy?usp=sharing
+Bottom-up E. coli ribosome and yeast Pol2: [Click me](https://drive.google.com/drive/folders/1juY5-S1EU3QCgiB-l_dV_LnmZ-0zEHvy?usp=sharing)
