@@ -29,7 +29,7 @@ If you have any suggestions or problems, you can leave a message to the develope
 
 You may or may not want to cite the paper:
 
-Lu, Lei, Robert J. Millikin, Stefan K. Solntsev, Zach Rolfs, Mark Scalf, Michael R. Shortreed, and Lloyd M. Smith. "Identification of MS-Cleavable and Noncleavable Chemically Cross-Linked Peptides with MetaMorpheus." Journal of proteome research 17, no. 7 (2018): 2370-2376.[link](https://pubs.acs.org/doi/10.1021/acs.jproteome.8b00141)
+Lu, Lei, Robert J. Millikin, Stefan K. Solntsev, Zach Rolfs, Mark Scalf, Michael R. Shortreed, and Lloyd M. Smith. "Identification of MS-Cleavable and Noncleavable Chemically Cross-Linked Peptides with MetaMorpheus." Journal of proteome research 17, no. 7 (2018): 2370-2376. [link](https://pubs.acs.org/doi/10.1021/acs.jproteome.8b00141)
 
 # Vignette
 Bottom-up E. coli ribosome and yeast Pol2: [Click me](https://drive.google.com/drive/folders/1juY5-S1EU3QCgiB-l_dV_LnmZ-0zEHvy?usp=sharing)
