@@ -3,22 +3,22 @@ O-Pair Search is a new approach to identify O-glycopeptides and localize O-glyco
 # Quick Start with example test files that you can use to ensure that your installation if performing correctly.
 1.	Install .NET Core 3.1 Runtime from Microsoft for Windows system. https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-3.1.3-windows-x64-installer
 2.	Download the most recent version of MetaMorpheus from https://github.com/smith-chem-wisc/MetaMorpheus/releases,  MetaMorpheusInstaller.msi. On Windows systems, double click the .msi file to install it. If you already have MetaMorpheus installed, try to update it to the newest version.
-3.	Download the test files (.raw data file, .toml file for parameters setting, .fasta database file) from https://uwmadison.box.com/s/ifuuy3nag8o4ill4qmx8u29pm123f9zw. Open MetaMorpheus, drag all three files to the Main panel. Click the ‘TestGlycoSearchTaskconfig’ will lead to check/change the parameters. For this example test, there is no need to change the parameters. Everything is already correctly configured. 
-4.	Click ‘Run All tasks’. The results will be in the same folder of the data files. 
+3.	Download the test files (.raw data file, .toml file for parameters setting, .fasta database file) from [Test data](https://drive.google.com/drive/folders/1_xAcH1k2Bqf-IyTAsUsK_WuM9o0qKj3Y?usp=sharing). Open MetaMorpheus, add the database, data file and task file. Double click the ‘TestGlycoSearchTaskconfig’ will lead to check/change the parameters. For this example test, there is no need to change the parameters.
+4.	Click ‘Run MetaMorpheus’ in the Run panel. The results will be in the same folder as the data files. 
 The ‘glyco_psm.tsv’ contains all the glycopeptide spectrum matches; ‘single_psm.tsv’ contains all the regular peptide spectrum matches; ‘protein_glyco_localization.tsv’ contains the localized glycans based on protein sites; ‘seen_glyco_localizaiton.tsv’ contains all glycan localization information; ‘prose.txt’ contains search information; ‘results.txt’ contains searching time and result information.  
 Details about the ‘glyco_psm.tsv’ information is in results table.
-5.	Open the glyco_psm.tsv’ with Excel, each row is describing one GlycoPSM. Please filter the GlycoPSMs with Target to be true and filter QValue with a threshold (most commonly, we keep Target GlycoPSMs with QValue < 0.01). 
-6.	To view glycopeptide spectrum matches. Open MetaMorpheus -> Data -> MetaDraw, drag one data file and the ‘glyco_psm.tsv’ file, click load button. After data is loaded, click the peptide sequence, and the peptide spectrum annotation will show up. Currently, MetaDraw can only load one MS data file at a time.
-7.	If you have any problem, you can look through the wiki of the Github project or leave a message to the developers by [github](https://github.com/smith-chem-wisc/MetaMorpheus/issues) or email mm_support@chem.wisc.edu. All your questions will be answered in 24 h.
+5.	Open the glyco_psm.tsv’ with Excel, each row is describing one GlycoPSM. Please filter the GlycoPSMs with 'Target' to be true and filter QValue with a threshold (most commonly, we keep Target GlycoPSMs with QValue < 0.01). 
+6.	To view glycopeptide spectrum matches. Open MetaMorpheus -> Visualize -> MetaDraw, drag one data file and the ‘glyco_psm.tsv’ file, click load button. After data is loaded, click the peptide sequence, and the peptide spectrum annotation will show up. 
+7.	If you have any problem, you can look through the wiki of the Github project or leave a message to the developers by [github](https://github.com/smith-chem-wisc/MetaMorpheus/issues) or email mm_support@chem.wisc.edu / llu56@wisc.edu. All your questions will be answered in 24 h.
 
 # Vignette
-Bottom-up mucins: https://drive.google.com/drive/folders/1_xAcH1k2Bqf-IyTAsUsK_WuM9o0qKj3Y?usp=sharing
+Bottom-up mucins: [Test Data](https://drive.google.com/drive/folders/1_xAcH1k2Bqf-IyTAsUsK_WuM9o0qKj3Y?usp=sharing)
 
 # Glycan Databases
 
 Users can add their own database for special purpose.
 
-Start MetaMorpheus -> Data -> Open Data with mods/data files -> go to folder ...\MetaMorpheus\Mods_Glycan\OGlycan, paste your own glycan database file here -> Restart MetaMorpheus -> You will see your own database.
+Start MetaMorpheus -> Setting -> Open Data with mods/data files -> go to folder ...\MetaMorpheus\Glycan_Mods\OGlycan, paste your own glycan database file here -> Restart MetaMorpheus -> You will see your own database.
 
 You can follow the exist glycan database files to create the new glycan database files. 
 
@@ -43,7 +43,7 @@ Ac C
 Xylose X
 SuccinylHex U
 Formylation M
-(If there are special requirement, please contact the developers)
+(If there are special requirement, please contact the developers. We have a new version support the adding or any type of sugar.)
 
 # Output
 
