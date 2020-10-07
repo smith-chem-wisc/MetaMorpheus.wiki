@@ -1,6 +1,3 @@
-I've been working with this for a long time and are still not ready yet.
+I've been working with this for a long time and it works but not perfect.
 
-We propose we can:
-1. Glycopeptide search.
-2. Glycopeptide family analysis.
-3. Glycan structure inference.
+Follow the O Glyco Search manual. 
