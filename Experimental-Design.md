@@ -14,11 +14,8 @@ Requirements for each designation for experimental design are listed here:
 > - Techrep - an integer, at least 1. Each fraction must have continuous techrep numbers starting at 1.
 
 ## Expected Output with Protein Inference Turned On
-* No Experimental Design File - One column of intensity for each individual raw file.
-* Experimental Design with Technical Replicates - Non-zero intensities are averaged across technical replicates to produce a combined output.
-* Experimental Design with Fractions - Fractions are summed. If normalization is turned on, then a pre-factor for each fraction is calculated first.
-* Experimental Design with Bioreps - Technical replicates and fractions are combined as described above yielding one column of protein intensity for each biorep
-* Experimental Design with Conditions - Technical replicates and fractions are combined as described above yield one column of protein intensity for each condition/biorep pair.
+* If the experimental design is not defined, each protein will have one column of intensities for each individual spectra file.
+* If the experimental design is defined, each protein will have one column of intensities for each biological replicate, regardless of how many fractions or technical replicates there are. Non-zero intensities are averaged across technical replicates. The fraction with the highest intensity is used as a peptide's quantity in that biological replicate, and protein intensities are calculated from the peptide intensities. If normalization is enabled, normalization happens before biorep-level intensity summarization.
 
 ## Advanced
 The experimental design window saves a file called ExperimentalDesign.tsv to the folder with the first spectra file marked "Use". There is no practical reason why you would want to alter this file manually if you are using the GUI (graphical user interface). If you are using the command-line version of MetaMorpheus, however, you will need to create the .tsv file yourself manually. An example file is attached on the bottom of this page. Be sure to follow the "Formatting" rules.
