@@ -6,7 +6,7 @@
 * To normalize intensity data, you must specify an [Experimental Design](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Experimental-Design).
 
 ## Protein Quantification
-* Protein label-free quantification is also handled by FlashLFQ. See [the FlashLFQ page](https://github.com/smith-chem-wisc/FlashLFQ) for a description of how protein quantification is handled.
+* Protein label-free quantification is also handled by FlashLFQ. You can read below to understand the intensity output when you choose to have MetaMorphe perform protein inference in conjunction with quantification. You and also view [the FlashLFQ page](https://github.com/smith-chem-wisc/FlashLFQ) for more explicit details.
 
 ## FlashLFQ Output in MetaMorpheus
 FlashLFQ outputs several text files, described here. The .tsv files are convenient to view with Microsoft Excel.
@@ -16,6 +16,10 @@ FlashLFQ outputs several text files, described here. The .tsv files are convenie
 *AllQuantifiedPeptides.tsv* - Peptide intensities are summed by full sequence; this makes it convenient to compare modified peptidoform intensities across runs. For each identified peptide, FlashLFQ finds the apex intensities for all relevant charge states within a narrow retention time window around the identification. FlashLFQ finds the highest apex intensity and then sums all the isotopic forms for that charge state. This single value is reported in the QuantifiedPeptides.tsv file. Note, this intensity is not a peak area or integration across multiple charge states and the full retention time. It is a charge state at a single time.
 
 *AllProteins.tsv* - Lists protein accessions, peptides, and protein intensities. The intensity is the sum of the 3 most intense peptides. The output of protein intensities depends on the [Experimental Design](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Experimental-Design) configuration. Fractions and technical replicates may be combined. Please review the Experimental Design page so that you get the output that you desire.
+
+## Normalization
+
+MetaMorpheus uses the median polish algorithm ([example](https://mgimond.github.io/ES218/Week11a.html#Median_polish)) on the peptide log2-transformed intensities, where the biological replicates are the columns and the peptides that are digestion products of the protein being quantified are the rows. After the median polish algorithm is complete, the column effects correspond to a relative protein quantity in the various biological replicates. These sample quantities are then un-logged and multiplied by a constant value, which is the top 3 peptide intensities in the first condition where there is at least 1 valid intensity value. The C# code is [here](https://github.com/smith-chem-wisc/mzLib/blob/f0d382c288630fc4da5c726ad185f764f97df2e7/FlashLFQ/FlashLFQResults.cs#L307) if that is helpful to you. 
 
 ## SILAC/SILAM Quantification
 Stable isotope labels can be searched and quantified using FlashLFQ in MetaMorpheus.
