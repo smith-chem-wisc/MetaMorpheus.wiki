@@ -13,6 +13,13 @@ Requirements for each designation for experimental design are listed here:
 > - Fraction - an integer, at least 1. Each biorep must have continuous fraction numbers starting at 1. If your data is not fractionated, just enter 1 for all fractions. It is OK for two bioreps to have different total numbers of fractions. It is NOT recommended to use a biorep if it is _missing_ a fraction with significant peptide intensity (_e.g._, if biorep 2 is missing fraction #5 out of 10 total fractions).
 > - Techrep - an integer, at least 1. Each fraction must have continuous techrep numbers starting at 1.
 
+## Expected Output with Protein Inference Turned On
+* No Experimental Design File - One column of intensity for each individual raw file.
+* Experimental Design with Technical Replicates - Non-zero intensities are averaged across technical replicates to produce a combined output.
+* Experimental Design with Fractions - Fractions are summed. If normalization is turned on, then a pre-factor for each fraction is calculated first.
+* Experimental Design with Bioreps - Technical replicates and fractions are combined as described above yielding one column of protein intensity for each biorep
+* Experimental Design with Conditions - Technical replicates and fractions are combined as described above yield one column of protein intensity for each condition/biorep pair.
+
 ## Advanced
 The experimental design window saves a file called ExperimentalDesign.tsv to the folder with the first spectra file marked "Use". There is no practical reason why you would want to alter this file manually if you are using the GUI (graphical user interface). If you are using the command-line version of MetaMorpheus, however, you will need to create the .tsv file yourself manually. An example file is attached on the bottom of this page. Be sure to follow the "Formatting" rules.
 
