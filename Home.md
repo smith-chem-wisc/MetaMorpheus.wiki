@@ -1,10 +1,10 @@
 # MetaMorpheus: Free, Open-Source PTM Discovery
 
-* [Calibration Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Calibration): Calibrate raw data, always give more and better identifications.
-* [G-PTM D Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/G-PTM-D:-Global-Post-translational-Modification-Discovery): Find as many PTMs as possible.
-* [Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/New-Search-Task:-Assumed-Spectral-Data-Parameters): Search raw data with classic search, ion-indexed modern search, semispecific search, non-specific search
-* [Crosslink Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/NewTask:-Crosslink-Search): Search crosslinked peptides with cleavable or non-cleavable crosslinkers.
-* [O-glycopeptide Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/1_New-Task:-O-Glyco-Search): O-Pair Search identifies O-glycopeptides using an ion-indexed open modification search and localizes O-glycosites using graph theory and probability-based localization.
+* [Calibration Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Calibration-Task): Calibrate raw data, always give more and better identifications.
+* [G-PTM D Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/G-PTM-D:-Global-Post-translational-Modification-Discovery-Task): Find as many PTMs as possible.
+* [Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Search-Task): Search raw data with classic search, ion-indexed modern search, semispecific search, non-specific search
+* [Crosslink Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Crosslink-Search-Task): Search crosslinked peptides with cleavable or non-cleavable crosslinkers.
+* [O-glycopeptide Search Task]https://github.com/smith-chem-wisc/MetaMorpheus/wiki/O-Glyco-Search-Task): O-Pair Search identifies O-glycopeptides using an ion-indexed open modification search and localizes O-glycosites using graph theory and probability-based localization.
 * [Hybrid Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Hybrid-Search-Task): Hybrid Search combines protein database search and spectral library search. The database search will be performed first and then the results will be further evaluated by an imported spectral library. 
 
 
