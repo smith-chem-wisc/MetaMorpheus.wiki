@@ -3,7 +3,7 @@
 ## Test Installation (Windows GUI)
 
 1. Download the latest MetaMorpheusInstaller.msi [release](https://github.com/smith-chem-wisc/MetaMorpheus/releases), and install MetaMorpheus.
-2. Download the example spectra and database files from [here](https://uwmadison.app.box.com/s/woh246eq30vtckxsfbae5pw0ltoznlca).
+2. [Download the example spectra and database files](https://uwmadison.box.com/s/woh246eq30vtckxsfbae5pw0ltoznlca).
 3. Open MetaMorpheus from the start menu, and drag and drop the .raw spectra files and the UniProt .xml database into MetaMorpheus.
 4. Add a series of Tasks to make a workflow for MetaMorpheus to follow. Drag the .toml files (these files store MetaMorpheus's search parameters) (Task1 - Task5) into the application.
   * Task1-SearchTaskconfig.toml - the standard search functionality.
@@ -27,7 +27,7 @@
 
 Please watch our <img src ="https://user-images.githubusercontent.com/16841846/40379523-eb130166-5dbb-11e8-8a03-559599cdd560.png">["How to run MetaMorpheus command line](https://www.youtube.com/watch?v=hYLe4NwZNWU) video on YouTube 
 1. Download the latest [release](https://github.com/smith-chem-wisc/MetaMorpheus/releases). Extract "MetaMorpheus_CommandLine.zip" using, for example, [7-Zip](http://www.7-zip.org/).
-2. Download the example spectra and database files at [https://uwmadison.box.com/v/MetaMorpheusPublic](https://uwmadison.box.com/s/2u42qp0b8jllywqzeungmjj04gplw5in) to the folder with the CMD.exe executable.
+2. [Download the example spectra and database files](https://uwmadison.box.com/s/woh246eq30vtckxsfbae5pw0ltoznlca) to the folder with the CMD.exe executable.
 3. Run the command:
 
 ```
@@ -39,7 +39,7 @@ CMD.exe -t Task1-SearchTaskconfig.toml Task2-CalibrateTaskconfig.toml Task3-Sear
 ## Test Installation (via .NET Core .dll - Linux, macOS, Windows)
 
 1. Download the latest [release](https://github.com/smith-chem-wisc/MetaMorpheus/releases). Extract files from "MetaMorpheus_CommandLine.zip".
-2. Download the files at [https://uwmadison.box.com/v/MetaMorpheusPublic](https://uwmadison.box.com/s/2u42qp0b8jllywqzeungmjj04gplw5in) to the folder with the CMD.dll file.
+2. [Download the example spectra and database files](https://uwmadison.box.com/s/woh246eq30vtckxsfbae5pw0ltoznlca) to the folder with the CMD.dll file.
 3. Run the command:
 
 * Thermo RAW files - Linux and Windows only (Thermo does not support macOS):
@@ -64,7 +64,7 @@ dotnet CMD.dll -t Task1-SearchTaskconfig.toml Task2-CalibrateTaskconfig.toml Tas
 
 1. Install [miniconda](https://docs.conda.io/en/latest/miniconda.html).
 2. Open the terminal and enter `conda install -c conda-forge metamorpheus`.
-3. Download the files at [https://uwmadison.box.com/v/MetaMorpheusPublic](https://uwmadison.box.com/s/2u42qp0b8jllywqzeungmjj04gplw5in).
+3. [Download the example spectra and database files](https://uwmadison.box.com/s/woh246eq30vtckxsfbae5pw0ltoznlca).
 4. Within that folder, run the command:
 
 * Thermo RAW files - Linux and Windows only (Thermo does not support macOS):
