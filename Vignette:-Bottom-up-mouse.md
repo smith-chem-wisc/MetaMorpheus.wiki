@@ -4,7 +4,7 @@ This page will walk you through using the MetaMorpheus graphical user interface 
 ## Download files
 First, click [this link](https://github.com/smith-chem-wisc/MetaMorpheus/releases/latest) to view the latest release of MetaMorpheus. Download MetaMorpheus by clicking "MetaMorpheusInstaller.msi". Run the installer and install MetaMorpheus.
 
-Then, download the vignette files from here: https://uwmadison.app.box.com/s/2u42qp0b8jllywqzeungmjj04gplw5in
+Then, download the vignette files from here: https://uwmadison.box.com/s/woh246eq30vtckxsfbae5pw0ltoznlca
 
 ## Using MetaMorpheus
 **1. Open MetaMorpheus** from the start menu.
