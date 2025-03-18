@@ -1,8 +1,10 @@
 **All Scores**  -- The scores of all the theoretical peptides that were searched against the spectrum. This is only reported if e-Value calculations are specified in the search task.
 
-**Base Sequence**  -- The peptide amino acid sequence without modifications.
+**Ambiguity Level** -- Ambiguity level as defined by [Smith et al](https://www.nature.com/articles/s41592-019-0573-x). This classification was originally designed for proteoform identifications, but is equally effective at communicating ambiguity in peptide identifications. See its [Wiki page](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Ambiguity#ambiguity-level) for details.
 
-**Base Sequences Mapped**
+**Base Sequence** -- The peptide amino acid sequence without modifications.
+
+**Base Sequences Mapped** -- The base sequence of the protein that was matched with the fragments in the experiment.
 
 **Best Peptide Notch QValue**
 
@@ -24,6 +26,8 @@
 
 **Delta Score** -- The MetaMorpheus score difference between the reported peptide and the next highest scoring peptide. If the next highest scoring peptide has the same score, both peptides are reported in the same row (ambiguity) and the next highest scoring peptide is used for the delta score. Thus, a delta score of 0 is not possible.
 
+**Detection_“filename”** -- When simultaneously searching multiple raw files, MetaMorpheus outputs the detection type of the given peak across all files with each file having its own column, named Detection_”filename”. The column named “Detection_X” corresponds to the detection method for the peak obtained from file X. 
+
 **Different Peak Matches**
 
 **eScore** -- An expectation score for the PSM (high is good). This is only reported if e-Value calculations are specified in the search task.
@@ -34,9 +38,11 @@
 
 **File Name** -- The filename and path that contained the scan used in the identification.
 
+**Fragment Sequence Coverage** -- Fraction of the protein that can be matched with the fragment sequence.
+
 **Full Sequence** -- The complete peptide sequence containing all variable and localized modifications.
 
-**Full Sequences Mapped**
+**Full Sequences Mapped** -- The full sequence of the protein that was matched with the fragments in the experiment.
 
 **Gene** -- The gene name associated with the protein.
 
@@ -46,7 +52,7 @@
 
 **Improvement Possible** -- The increase in the MetaMorpheus score produced by localization of the modification to the position specified in the Full Sequence.
 
-**Intensity**
+**Intensity_“filename”** -- When simultaneously searching multiple raw files, MetaMorpheus outputs the quantified intensity of the given peak across all files with each file having its own column, named Intensity_”filename”. The column named “Intensity_X” corresponds to the peak intensity obtained from file X. 
 
 **Localized Scores** -- If there is no ambiguity (only one peptide was assigned), then there is an attempt to localize the mass difference between the experimental and theoretical precursor masses. This mass difference is "placed" on each possible amino acid, and the resulting peptide score is calculated and reported in this column. Each reported score represents an amino acid (N-to-C) that the mass difference was "localized" to.
 
@@ -66,6 +72,8 @@
 
 **Matched Ion Intensities** -- The observed intensities for the matched product ions.
 
+**MBR Score** -- The measurement to evaluate the MBR identification, calculated by getting the geometric mean four factors (ex. The distribution similarity between the anchor and donor peptide on their retention time, mass error, matched scan and intensity). The score from 1 to 100, higher scores are better.
+
 **Missed Cleavages** -- Digestion of proteins into peptides by proteases (e.g. trypsin) is occasionally incomplete. Users may specify the number of allowed missed cleavages to compensate for incomplete digestion of proteins. This expands the search space. Commonly, two missed cleavages are allowed. However, observation of missed cleavages should be expected as a rare event. For non-specific digestions, the number of missed cleavages is often reported as (the peptide length - 1).
 
 **Modification Info List**
@@ -76,9 +84,12 @@
 
 **Mods Combined Chemical Formula** -- The aggregated chemical formula of all identified modification.
 
-**MS2 Retention Time**
+**MS2 Retention Time** -- The retention time (min) at which the MS2 scan for a given peak was initiated/obtained.
 
 **Next Amino Acid** -- Amino acid in the protein that is next in line on the C-terminal end.
+
+**Normalized Spectral Angle** -- Normalized Spectral Angle is used to measure the similarity between two spectra. Two identical spectra will have a spectral angle of 1, whereas two completely different spectra will have a spectral angle of 0. 
+$Spectral Angle = 1 + 2\frac{cos^{-1}(\hat{V}\_{library} \cdot \hat{V}_{experiment})}{\pi}$
 
 **Notch** -- A narrow mass window in which the is an allowed mass difference between the experimentally observed peptide and the best matching theoretical peptide. This is an arbitrary number that signifies the notch's category.
 
@@ -92,41 +103,43 @@
 
 **Number of Proteins in Group** -- (Protein Groups Output) -- The number of proteins in the protein group. Multiple proteins are associated with a peptide identification when parsimony cannot distinguish between the options.
 
-**Number of PSMs** -- (Protein Groups Output) -- The number of peptide spectral matches below with a Q-Value <0.01 observed for all peptides assigned to the protein group.
-
 **Number of Unique Peptides** -- (Protein Groups Output) -- Number of unique proteins for the protein group. See **Unique Peptides** definition.
 
 **Organism**
 
 **Organism Name** -- The database specified organism that the peptide's parent protein originated from.
 
-**Peak Apex Mass Error (ppm)**
+**Peak Apex Mass Error (ppm)** -- The difference between the theoretical mass and the precursor monoisotopic mass.
 
 **Peak Charge**
 
-**Peak Detection Type**
+**Peak Detection Type** -- Describes how a peak was detected for quantification. Typically, MSMS and MBR (match between runs).
 
-**Peak intensity**
+**Peak intensity** -- Intensity of the MS1 peak. The sum of intensity from each peak of the apex isotopic envelope.
 
-**Peak MZ**
+**Peak MZ** -- The measured MS1 m/z for the peak.
 
-**Peak RT Apex**
+**Peak RT Apex** -- The retention time (min) at which a peak is most intense.
 
-**Peak RT End**
+**Peak RT End** -- The retention time (min) at which a peak is last detected.
 
-**Peak RT Start**
+**Peak RT Start** -- The retention time (min) at which a peak is first detected.
 
-**Peak Split Valley RT**
+**Peak Split Valley RT** -- The retention time of the valley separating the current peak from the next closest peak.
+
+**PEP** -- Posterior Error Probabilities are calculated by a percolator-like gradient-boosted binary decision tree [ref](https://doi.org/10.1021/acs.jproteome.0c00838). This value represents the probability that a given spectral match is incorrect.
+
+**PEP Q-Value** -- A traditional Q-Value calculation with results ranked by ascending PEP, as opposed to the Q-Value column which is ranked by descending MetaMorpheus score. This value represents the probability that a given result is wrong, in the set containing all matches with a PEP value less than or equal to the given result. 
 
 **Peptide Description** -- A brief statement regarding the peptide's digestion.
 
 **Peptide Monoisotopic Mass** -- The mass of the peptide calculated from atoms in their most abundant isotopic form (12C, 16O, 14N, etc.). This is the uncharged (neutral) mass.
 
-**Precursor Charge** -- Th charge of the isolated precursor peptide.
+**Precursor Charge** -- The charge of the isolated precursor peptide.
 
 **Precursor Mass** -- The neutral (uncharged) mass of the peptide.
 
-**Precursor MZ** -- The mass to charge of the isolated precursor peptide. This is not necessarily the selected MZ for isolation.
+**Precursor MZ** -- The mass to charge of the isolated precursor peptide. This is not necessarily the selected MZ for isolation. 
 
 **Precursor Scan Number** -- The scan number of the most recent MS1 scan.
 
@@ -134,9 +147,9 @@
 
 **Protein Accession** -- The accession number of the protein as specified in the protein database.
 
-**Protein Cumulative Decoy**
+**Protein Cumulative Decoy** -- The protein group of all decoy proteins matching below the given Q-Value.
 
-**Protein Cumulative Target**
+**Protein Cumulative Target** -- The protein group of all target proteins matching below the given Q-Value.
 
 **Protein Decoy/Contaminant/Target**
 
@@ -146,11 +159,13 @@
 
 **Protein Name** -- The full name of the peptide's parent protein.
 
-**Protein QValue**
+**Protein QValue** -- The possibility that we get a decoy protein from a given protein set.
 
 **Protein Unmodified Mass**
 
-**PSMs Mapped**
+**PSM Count** -- (Protein Groups Output) -- The number of peptide spectral matches below with a Q-Value <0.01 observed for all peptides assigned to the protein group.
+
+**PSMs Mapped** -- Number of MS2 PSMs that mapped to the precursor peptide. This correlates to the number of peptide fragmentation events seen for the given precursor.
 
 **QValue** -- The q-value for the identification, calculated as the number of cumulative decoys (false positives) divided by the number of cumulative targets (true positives).
 
@@ -176,7 +191,7 @@
 
 **Start and End Residues In Protein** -- The one-based amino acid positions of the peptide in the parent protein(s).
 
-**Theoretical MZ**
+**Theoretical MZ** -- Mass obtained from the precursor monoisotopic mass divided by its deconvoluted charge.
 
 **Theoreticals Searched** -- The number of theoretical peptides searched against the spectrum. This is only reported if e-Value calculations are specified in the search task.
 
