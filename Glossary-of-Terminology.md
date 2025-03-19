@@ -6,9 +6,9 @@
 
 **Base Sequences Mapped** -- The base sequence of the protein that was matched with the fragments in the experiment.
 
-**Best Peptide Notch QValue**
+**Best Peptide Notch QValue** -- The **QValue Notch** for the peptide in the protein group with the highest scoring peptide spectrum match.
 
-**Best Peptide Score**
+**Best Peptide Score** -- The MetaMorpheus **Score** of the peptide in the protein group with the highest scoring peptide spectrum match.
 
 **Contaminant** -- Specifies if the peptide's parent protein is from a contaminant database, "Y", or not "N". 
 
