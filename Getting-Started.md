@@ -42,7 +42,7 @@ CMD.exe -t Task1-SearchTaskconfig.toml Task2-CalibrateTaskconfig.toml Task3-Sear
 2. [Download the example spectra and database files](https://uwmadison.box.com/s/woh246eq30vtckxsfbae5pw0ltoznlca) to the folder with the CMD.dll file.
 3. Run the command:
 
-* Thermo RAW files - Linux and Windows only (Thermo does not support macOS):
+* Thermo RAW files - Linux, macOS and Windows:
 
 ```
 dotnet CMD.dll -t Task1-SearchTaskconfig.toml Task2-CalibrateTaskconfig.toml Task3-SearchTaskconfig.toml Task4-GPTMDTaskconfig.toml Task5-SearchTaskconfig.toml -s 04-30-13_CAST_Frac4_6uL.raw 04-30-13_CAST_Frac5_4uL.raw -d uniprot-mouse-reviewed-1-24-2018.xml.gz uniprot-cRAP-1-24-2018.xml.gz
@@ -67,7 +67,7 @@ dotnet CMD.dll -t Task1-SearchTaskconfig.toml Task2-CalibrateTaskconfig.toml Tas
 3. [Download the example spectra and database files](https://uwmadison.box.com/s/woh246eq30vtckxsfbae5pw0ltoznlca).
 4. Within that folder, run the command:
 
-* Thermo RAW files - Linux and Windows only (Thermo does not support macOS):
+* Thermo RAW files - Linux, macOS and Windows:
 
 ```
 metamorpheus -t Task1-SearchTaskconfig.toml Task2-CalibrateTaskconfig.toml Task3-SearchTaskconfig.toml Task4-GPTMDTaskconfig.toml Task5-SearchTaskconfig.toml -s 04-30-13_CAST_Frac4_6uL.raw 04-30-13_CAST_Frac5_4uL.raw -d uniprot-mouse-reviewed-1-24-2018.xml.gz uniprot-cRAP-1-24-2018.xml.gz

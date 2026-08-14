@@ -12,7 +12,7 @@ The command-line arguments are:
 
 `-d` - The protein databases (.fasta, .xml, .fasta.gz, .xml.gz file formats are supported)
 
-`-s` - The spectra files (.mzML and .mgf are supported on Linux/OSX/Windows; Thermo .raw is supported on Windows)
+`-s` - The spectra files (.mzML, .mgf and Thermo .raw are supported on Linux/macOS/Windows)
 
 `-t` - The task .toml files(i.e., a file containing MetaMorpheus's search settings)
 
@@ -34,9 +34,9 @@ Preferably, when specifying a filepath, use the absolute file path inside of quo
 `CMD.exe -d "C:\MyFolder\myDatabase.fasta" -t "\home\myfolder\myTask1.toml" "\home\myfolder\myTask2.toml" -s "C:\MyFolder\mySpectraFile.mzML"`
 
 ## Linux
-MetaMorpheus is best run in Linux via .NET Core. The current MetaMorpheus version requires .NET Core 2.1. You can also use Mono, though historically there have been RAM issues. 
+MetaMorpheus runs on Linux via .NET. The current version requires the [.NET 10 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0); the command-line version needs only the Runtime, not the SDK. 
 
-You can run the .NET Core version of MetaMorpheus with the "dotnet CMD.dll" command. You will likely not be able to open Thermo .raw files in Linux; you should [convert](https://github.com/smith-chem-wisc/FlashLFQ/wiki/Converting-spectral-data-files-with-MSConvert) them to .mzML before searching with MetaMorpheus.
+You can run the .NET Core version of MetaMorpheus with the "dotnet CMD.dll" command. Thermo .raw files can be searched directly on Linux, so no conversion is needed; if you would rather work in an open format, you can still [convert](https://github.com/smith-chem-wisc/FlashLFQ/wiki/Converting-spectral-data-files-with-MSConvert) them to .mzML first.
 
 **Example:**
 
