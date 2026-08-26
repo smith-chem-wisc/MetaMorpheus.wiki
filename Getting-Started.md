@@ -38,6 +38,10 @@ CMD.exe -t Task1-SearchTaskconfig.toml Task2-CalibrateTaskconfig.toml Task3-Sear
 
 ## Test Installation (via .NET Core .dll - Linux, macOS, Windows)
 
+This route needs the [.NET 10 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) installed; the command-line version needs only the Runtime, not the SDK. MetaMorpheus 1.1.8 and later require .NET 10 — earlier releases used .NET 8, so if you are upgrading you will need the newer runtime. Running against an older runtime reports `You must install or update .NET to run this application` and names the version it wanted.
+
+Apple Silicon (M1 and later) is supported natively from 1.1.8 onwards. Earlier releases fail on first run with `Could not load file or assembly 'CMD'`; if you see that, update rather than trying to work around it.
+
 1. Download the latest [release](https://github.com/smith-chem-wisc/MetaMorpheus/releases). Extract files from "MetaMorpheus_CommandLine.zip".
 2. [Download the example spectra and database files](https://uwmadison.box.com/s/woh246eq30vtckxsfbae5pw0ltoznlca) to the folder with the CMD.dll file.
 3. Run the command:
@@ -61,6 +65,8 @@ dotnet CMD.dll -t Task1-SearchTaskconfig.toml Task2-CalibrateTaskconfig.toml Tas
 ```
 
 ## Test Conda Installation (Linux, macOS, Windows)
+
+Conda pulls in a suitable .NET runtime for you, so there is nothing to install separately on this route.
 
 1. Install [miniconda](https://docs.conda.io/en/latest/miniconda.html).
 2. Open the terminal and enter `conda install -c conda-forge metamorpheus`.
