@@ -103,7 +103,7 @@ $Spectral Angle = 1 + 2\frac{cos^{-1}(\hat{V}\_{library} \cdot \hat{V}_{experime
 
 **Number of Proteins in Group** -- (Protein Groups Output) -- The number of proteins in the protein group. Multiple proteins are associated with a peptide identification when parsimony cannot distinguish between the options.
 
-**Number of Unique Peptides** -- (Protein Groups Output) -- Number of unique proteins for the protein group. See **Unique Peptides** definition.
+**Number of Unique Peptides** -- (Protein Groups Output) -- Number of distinct peptides listed under **Unique Peptides** for the protein group. mzIdentML output's MS:1001097 (distinct peptide sequences) carries the same number.
 
 **Organism**
 
@@ -185,7 +185,7 @@ $Spectral Angle = 1 + 2\frac{cos^{-1}(\hat{V}\_{library} \cdot \hat{V}_{experime
 
 **Sequence Variations** -- Sequence variants identified.
 
-**Shared Peptides** -- (Protein Groups Output) -- Peptides that are shared between multiple proteins in the protein database(s) used for the search are listed.
+**Shared Peptides** -- (Protein Groups Output) -- Peptides of this protein group that another protein group of the search also contains.
 
 **Splice Sites** -- If the search was conducted using a database that contains annotated splice sites, this column contains splice sites which the PSM or peptide crossed.
 
@@ -197,6 +197,6 @@ $Spectral Angle = 1 + 2\frac{cos^{-1}(\hat{V}\_{library} \cdot \hat{V}_{experime
 
 **Total Ion Current** -- The total ion current of the MS2 spectrum. This is the sum of intensities from every MS2 peak. These intensities can come from fragmentation of multiple precursors depending on the selectivity for fragmentation (aka isolation width) and crowdedness of the MS1 spectrum.
 
-**Unique Peptides** -- (Protein Groups Output) -- Peptides that are unique to the listed protein (they can only come from that one protein, based on the database _in silico_ digestion). Currently, peptides that are unique to the group are not listed here; i.e., a protein group with >1 protein will always have 0 unique peptides because they are shared between all proteins in the group.
+**Unique Peptides** -- (Protein Groups Output) -- Peptides that no other protein group of the search contains. A peptide that several database proteins share is unique to the group when those proteins are all in this one group (e.g. calmodulin, P0DP23|P0DP24|P0DP25), or when protein parsimony did not need the others. Judged among every protein group the search keeps, whatever its q-value, and per protease, so with several proteases one sequence can be unique to a group for each protease; quantification keys a peptide on its sequence alone, so it treats such a sequence as shared. Label-free and isobaric protein quantification use the same meaning when "Use shared peptides for protein quantification" is off. Protein parsimony itself still chooses proteins from database-level uniqueness. From MetaMorpheus 1.1.13 on; earlier versions listed only peptides that one database protein alone can produce, so a group of more than one protein always had none.
 
 **Write Excel Compatible TSVs** -- Microsoft Excel only allows 32000 characters in a single cell. If the cell contains more than 32000 characters, the cell wraps to the next line, which can result in "garbled"-looking output. You can make MetaMorpheus write Excel-compatible output by going to Settings -> Close MetaMorpheus and open global settings file -> change "WriteExcelCompatibleTSVs" from "false" to "true". Note that by enabling this setting, if the line is too long for Excel, "Too long for Excel" will be written instead of the expected output.

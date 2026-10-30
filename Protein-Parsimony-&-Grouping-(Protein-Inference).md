@@ -11,10 +11,10 @@ Output is located in the ProteinGroups .tsv file and can be opened with Excel, N
 * Gene - Gene names (from the input protein database) for all proteins in the group are listed here with the "|" character as the delimiter.
 * Protein Full Name - Protein names (from the input protein database) for all proteins in the group are listed here with the "|" character as the delimiter.
 * Number of proteins in group - The number of proteins in the protein group.
-* Unique peptides - Peptides that are unique to the listed protein (they can only come from that one protein, based on the database _in silico_ digestion). Currently, peptides that are unique to the *group* are not listed here; i.e., a protein group with >1 protein will always have 0 unique peptides because they are shared between all proteins in the group.
-* Shared peptides - Peptides that are shared between multiple proteins or protein groups are listed.
+* Unique peptides - Peptides that no other protein group of the search contains. A peptide several proteins share is unique to the *group* when those proteins are all in this group, or when parsimony did not need the others. Judged among every protein group the search keeps, whatever its q-value. Parsimony itself still chooses proteins from database-level uniqueness (a peptide only one database protein can produce). From MetaMorpheus 1.1.13 on; earlier versions listed only peptides that one database protein alone can produce, so a group of more than one protein always had none.
+* Shared peptides - Peptides of the group that another protein group also contains.
 * Number of peptides - Sum of unique + shared peptides.
-* Number of unique peptides - Number of unique proteins for the group.
+* Number of unique peptides - Number of distinct unique peptides of the group. mzIdentML output's MS:1001097 carries the same number.
 * Sequence coverage % - Number of residues observed (in the group's peptides) divided by the total number of residues in the protein, as a percent.
 * Sequence coverage - Displays the sequence coverage for each protein in the group with the "|" character as the delimiter. Lowercase residues were not observed. Uppercase residues were observed.
 * Number of PSMs - Number of PSMs with Q-Values <0.01 corresponding to the peptides observed for the group.
@@ -32,7 +32,7 @@ Output is located in the ProteinGroups .tsv file and can be opened with Excel, N
 ## Methodology- Multiple Proteases
 * If multiple raw files from different proteolytic digestions are searched using file specific parameters and the "Apply Protein Parsimony & Construct Protein Groups" box is checked, protein groups are constructed using peptides aggregated from all of the proteolytic digestions.
 * The peptides which are used for protein group construction are determined by the calculation of protease specific Q-Values. All PSMs for a specific protease are aggregated prior to a Q-Value cutoff of 0.01 being applied.
-* The classification of a peptide as shared or unique is dependent on its protease of origin.
+* The classification of a peptide as shared or unique is dependent on its protease of origin: a peptide is shared when another group contains the same sequence from the same protease.
 
 ## Further Reading
 For an excellent and complete description of parsimony and the protein inference problem, consult:
