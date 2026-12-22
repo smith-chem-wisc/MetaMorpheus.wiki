@@ -3,6 +3,7 @@
 * [Calibration Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Calibration-Task): Calibrate raw data, always give more and better identifications.
 * [G-PTM D Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/G-PTM-D:-Global-Post-translational-Modification-Discovery-Task): Find as many PTMs as possible.
 * [Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Search-Task): Search raw data with classic search, ion-indexed modern search, semispecific search, non-specific search
+* [DIA Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/DIA-Library-Search-Task): Identify peptides in data-independent acquisition (DIA) data, with a spectral library or one predicted from your protein database.
 * [Crosslink Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Crosslink-Search-Task): Search crosslinked peptides with cleavable or non-cleavable crosslinkers.
 * [O-glycopeptide Search Task]https://github.com/smith-chem-wisc/MetaMorpheus/wiki/O-Glyco-Search-Task): O-Pair Search identifies O-glycopeptides using an ion-indexed open modification search and localizes O-glycosites using graph theory and probability-based localization.
 * [Hybrid Search Task](https://github.com/smith-chem-wisc/MetaMorpheus/wiki/Hybrid-Search): Hybrid Search combines protein database search and spectral library search. The database search will be performed first and then the results will be further evaluated by an imported spectral library. 
