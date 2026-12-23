@@ -2,7 +2,7 @@ The DIA search task identifies peptides and proteins in data-independent acquisi
 
 You can give it a spectral library, or only a protein database. With only a database, it predicts the library for you.
 
-*This page describes MetaMorpheus versions after 1.1.17. Version 1.1.17 has the same search, but only from the command line. In earlier versions, some of the settings and files below are missing.*
+*This page describes MetaMorpheus 1.1.18 and later. Version 1.1.17 has the same search, but only from the command line. In earlier versions, some of the settings and files below are missing.*
 
 ## What you need
 - **Spectra files** from a DIA run, as Thermo .raw or .mzML. The task has been tested on Thermo instruments (Orbitrap and Astral). Data from other vendors are untested.
@@ -36,6 +36,10 @@ You can give it a spectral library, or only a protein database. With only a data
 | Protease, missed cleavages, peptide lengths, modifications | trypsin, 2, 7 and up, carbamidomethyl C and oxidized M | Predicted libraries and protein inference. A predicted library holds peptides of 30 residues or fewer |
 
 You do not need a Calibrate task first. Each file's retention times and masses are calibrated during the search.
+
+## Known limits in 1.1.18
+- File-specific settings are ignored, without a warning. Search files that need a different protease or tolerance in a separate task.
+- For 17 of the 30 proteases, including those with a "not before proline" rule, a library can't be predicted with the default decoys. Set Decoys to "Reversed" in the task window. Expect somewhat more false matches than the q-values say.
 
 ## Output
 | File | What it holds |
